@@ -30,13 +30,13 @@ button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible,.s
 #room { width: 95vw; max-width: 1500px; margin: auto; padding: 18px 0 }
 #room,header,#bar,#decision,#line,#stage { min-width: 0 }
 header,footer,#bar,.speaker,.gilt,#signature,.modes,.heading,.bottom { display: flex; align-items: center }
-header { justify-content: space-between; margin: 0 2px 16px; color: #ffe6ad }
-#signature { font: 600 24px Georgia, serif; letter-spacing: -.03em }
+header { justify-content: space-between; column-gap: 8px; margin: 0 2px 16px; color: #ffe6ad }
+#signature { font: 600 24px Georgia, serif; letter-spacing: -.03em; white-space: nowrap }
 #signature svg { margin-right: 10px; color: #edc176 }
 .modes,#books { padding: 3px; border: 1px solid #ecca822f; background: #071b20aa; border-radius: 7px }
 .modes button { font-size: 14px; padding: 7px 14px; color: #b2c7be; border-radius: 4px }
 .modes button[aria-pressed=true] { color: #ffde9d; background: #2d4c46 }
-#books { max-width: 36%; padding: 7px 10px; font-size: 14px }
+#books { min-width: 0; max-width: 36%; padding: 7px 10px; font-size: 14px }
 #player { position: relative; background: #102529; border-radius: 6px; box-shadow: 0 32px 86px #0007, 0 1px 0 #9370438c, 0 0 0 1px #a47b4282 }
 #stage { width: 100%; position: relative; background: #112830; overflow: hidden; border-radius: 6px 6px 0 0; user-select: none }
 #stage:before { content: ""; display: block; padding-top: 56.25% }
@@ -211,6 +211,7 @@ footer button,footer a { color:#f2ce8d; border-bottom:1px dotted #99724a; text-d
   #bar #library,#bar #flow,#bar #pace,#bar #lang,#clock { font-size:11px }
   .modes button { font-size:11px; padding:6px 7px }
   #signature { font-size:17px }
+  :lang(en) #signature svg { display:none }
   #line #speech { font-size:17px }
   #line.long #speech { font-size:16px }
 }

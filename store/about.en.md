@@ -12,4 +12,4 @@ Open the bookshelf for **The Tide Bell**, a short story about a little bell, a d
 
 ## Credits
 
-Adapted from Jules Verne. Storybook's retelling, illustrations and narration are AI-assisted. The branching stories are original additions to this edition. The native app uses Rust, raylib and Gizlet Sans.
+Adapted from Jules Verne. Shadow Theatre's retelling, illustrations and narration are AI-assisted. The branching stories are original additions to this edition. The native app uses Rust, raylib and Gizlet Sans.

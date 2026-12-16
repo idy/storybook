@@ -7,7 +7,7 @@ use std::collections::BTreeSet;
 use std::path::Path;
 
 pub const SPEEDS: [f32; 4] = [0.75, 1., 1.25, 1.5];
-pub const PAGE: usize = 6;
+pub const PAGE: usize = 5;
 
 #[derive(Clone, Debug, Default, Serialize, Deserialize, PartialEq, Eq)]
 pub struct Checkpoint {
@@ -378,7 +378,10 @@ impl<'a> Player<'a> {
             Action::Mute => self.progress.muted = !self.progress.muted,
             Action::Flow => self.progress.continuous = !self.progress.continuous,
             Action::Restart if accept => self.restart(),
-            Action::Guide if accept => self.screen = Screen::Guide,
+            Action::Guide if accept => {
+                self.screen = Screen::Guide;
+                self.cursor = 0;
+            }
             Action::Exit if accept => self.quit = true,
             _ => {}
         }
@@ -685,14 +688,17 @@ impl<'a> Player<'a> {
                 }
                 A => self.menu_action(1, true),
                 Up | Down => self.cursor = shift(self.cursor, dir, self.menu_items().len()),
+                L1 | R1 => self.cursor = turn_page(self.cursor, dir, self.menu_items().len()),
                 Left | Right => self.menu_action(dir, false),
                 _ => {}
             },
-            Screen::Guide => {
-                if matches!(b, A | B) {
-                    self.close_submenu()
+            Screen::Guide => match b {
+                A | B => self.close_submenu(),
+                Left | Right | Up | Down | L1 | R1 => {
+                    self.cursor = turn_page(self.cursor, dir, crate::labels::GUIDE.len())
                 }
-            }
+                _ => {}
+            },
             Screen::Gallery => match b {
                 B => self.close_submenu(),
                 A => self.open_gallery(self.cursor),
@@ -700,11 +706,7 @@ impl<'a> Player<'a> {
                     self.cursor = shift(self.cursor, dir, self.book.routes.endings.len())
                 }
                 L1 | R1 => {
-                    self.cursor = shift(
-                        self.cursor,
-                        dir * PAGE as isize,
-                        self.book.routes.endings.len(),
-                    )
+                    self.cursor = turn_page(self.cursor, dir, self.book.routes.endings.len())
                 }
                 _ => {}
             },
@@ -712,7 +714,7 @@ impl<'a> Player<'a> {
                 B => self.close_submenu(),
                 A => self.change_book = Some(self.shelf[self.cursor].root.clone()),
                 Left | Right | Up | Down => self.cursor = shift(self.cursor, dir, self.shelf.len()),
-                L1 | R1 => self.cursor = shift(self.cursor, dir * PAGE as isize, self.shelf.len()),
+                L1 | R1 => self.cursor = turn_page(self.cursor, dir, self.shelf.len()),
                 _ => {}
             },
             Screen::Chapters => match b {
@@ -727,12 +729,12 @@ impl<'a> Player<'a> {
                     self.resume()
                 }
                 Up | Down | L1 | R1 => {
-                    let jump = if matches!(b, L1 | R1) {
-                        dir * PAGE as isize
+                    let len = self.book.chapters.len();
+                    self.cursor = if matches!(b, L1 | R1) {
+                        turn_page(self.cursor, dir, len)
                     } else {
-                        dir
+                        shift(self.cursor, dir, len)
                     };
-                    self.cursor = shift(self.cursor, jump, self.book.chapters.len());
                     self.chosen_passage =
                         self.book.scenes[self.book.chapters[self.cursor].start].passage;
                 }
@@ -757,4 +759,55 @@ impl<'a> Player<'a> {
 
 fn shift(index: usize, by: isize, len: usize) -> usize {
     (index as isize + by).rem_euclid(len.max(1) as isize) as usize
+}
+
+// Advance by page, keeping the row when possible. A short last page must
+// still be reachable from the bottom of the preceding page.
+fn turn_page(index: usize, dir: isize, len: usize) -> usize {
+    let page = shift(index / PAGE, dir, len.div_ceil(PAGE));
+    (page * PAGE + index % PAGE).min(len.saturating_sub(1))
+}
+
+#[cfg(test)]
+mod pagination {
+    use super::*;
+    use Button::*;
+
+    #[test]
+    fn last_page_keeps_a_valid_selection() {
+        assert_eq!(turn_page(9, 1, 12), 11);
+        assert_eq!(turn_page(11, 1, 12), 1);
+        assert_eq!(turn_page(0, -1, 12), 10);
+        assert_eq!(turn_page(1, 1, 2), 1);
+    }
+
+    #[test]
+    fn paged_guide_returns_to_its_menu_row() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("data/verne");
+        let book = Book::load(&root).unwrap();
+        let mut reader = Player::fresh(&book, "zh");
+        reader.shelf = crate::book::shelf(&root);
+        reader.press(B);
+        reader.press(R1);
+        reader.press(R1);
+        let row = reader.cursor;
+        assert_eq!(reader.menu_items()[row], Action::Guide);
+        reader.press(A);
+        assert_eq!((reader.screen, reader.cursor), (Screen::Guide, 0));
+        reader.press(Right);
+        assert_eq!(reader.cursor, PAGE);
+        reader.press(B);
+        assert_eq!((reader.screen, reader.cursor), (Screen::Menu, row));
+        reader.press(B);
+        reader.press(Start);
+        reader.press(R1);
+        assert_eq!(reader.cursor, PAGE);
+        reader.press(Right);
+        let passage = reader.chosen_passage;
+        reader.press(A);
+        assert_eq!(
+            (reader.scene().chapter, reader.scene().passage),
+            (PAGE, passage)
+        );
+    }
 }

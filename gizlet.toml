@@ -1,5 +1,5 @@
 id = "io.github.idy.storybook"
-name = "Storybook"
+name = "Shadow Theatre"
 version = "0.1.2"
 kind = "app"
 category = "app"
@@ -17,8 +17,8 @@ screenshots = [
 ]
 
 [names]
-zh-CN = "故事剧场"
-ja = "物語の劇場"
+zh-CN = "剪影戏"
+ja = "影絵劇"
 
 [descriptions]
 zh-CN = "跟着提灯走进《地心游记》的纸偶剧场。45 章中英日配音，中文逐字、英日逐词高亮。可连读正篇，也可自己选路，体验十二种结局。另收录原创短篇《潮汐铃》。"

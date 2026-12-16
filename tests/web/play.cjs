@@ -96,6 +96,7 @@ async function play(browser, url, hosted) {
   } else {
     const isWeb=mode!=='xhs';
     if(isWeb)await el('#lang').selectOption('en');
+    else assert.equal(await page.title(),await el('#title').textContent());
     await click('#go');
     await el('#speech .lit').waitFor();
     await click('#go');
@@ -105,8 +106,10 @@ async function play(browser, url, hosted) {
     await click('#next');
     await el('#stage[data-scene="c01s04"]').waitFor();
     if (isWeb) {
-      for (const language of ['ja','zh','en']) {
+      for (const [language,name] of [['ja','影絵劇'],['zh','剪影戏'],['en','Shadow Theatre']]) {
         await el('#lang').selectOption(language);
+        assert.equal(await el('#app-name').textContent(),name);
+        assert.equal(await page.title(),await el('#title').textContent()+' · '+name);
         await el('#speech .lit').waitFor();
         assert.equal(await el('#voice').evaluate(e=>e.error),null);
       }
@@ -135,11 +138,15 @@ async function play(browser, url, hosted) {
     assert.equal(await el('#stage').getAttribute('data-scene'),'c05s05');
     await click('#story');
     assert.equal(await el('#stage').getAttribute('data-scene'),storedScene);
-    for(const [width,height] of [[320,680],[390,844],[768,900],[640,480],[1280,720]]) {
+    for(const [width,height] of [[320,680],[390,844],[768,572],[768,900],[640,480],[1280,720]]) {
       await page.setViewportSize({width,height});
       await page.waitForTimeout(90);
       const span=await page.evaluate(()=>document.documentElement.scrollWidth);
       assert(span<=width+1,'Horizontal overflow at '+width);
+      if(await el('#signature').isVisible() && await el('#modes').isVisible()) {
+        const top=await el('#signature').boundingBox(), modes=await el('#modes').boundingBox();
+        assert(top.height<=36 && top.x+top.width<=modes.x+1,'Header overlap at '+width);
+      }
     }
     if(await el('#books').isVisible()) {
       const ids=await el('#books option').evaluateAll(o=>o.map(x=>x.value));
