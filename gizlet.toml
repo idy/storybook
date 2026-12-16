@@ -1,6 +1,6 @@
 id = "io.github.idy.storybook"
 name = "Shadow Theatre"
-version = "0.1.2"
+version = "0.1.3"
 kind = "app"
 category = "app"
 platform = "native"
