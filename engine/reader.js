@@ -83,7 +83,9 @@ async function startStorybook(host) {
     by('story').setAttribute('aria-pressed', String(!score.interactive));
     by('explore').setAttribute('aria-pressed', String(score.interactive));
     title.textContent = text(score.book.title);
-    document.title = title.textContent + ' · Storybook';
+    const appName = t('剪影戏','Shadow Theatre','影絵劇');
+    by('app-name').textContent = appName;
+    document.title = root.classList.contains('xhs') ? title.textContent : title.textContent + ' · ' + appName;
     by('author').textContent = text(score.book.author);
     by('jacket').classList.toggle('long', score.lang === 'en' || title.textContent.length > 6);
     by('jacket').classList.toggle('wide', title.textContent.length > 41);

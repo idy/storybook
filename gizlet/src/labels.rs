@@ -20,17 +20,17 @@ pub fn language(lang: &str) -> &str {
 pub fn action(lang: &str, option: Action) -> &'static str {
     use Action::*;
     let (zh, en, ja) = match option {
-        Resume => ("回到剧场", "Back to the story", "劇場へ"),
+        Resume => ("继续阅读", "Continue", "つづきから"),
         Mode => ("阅读方式", "Reading mode", "読み方"),
         Chapters => ("目录与选段", "Chapters & passages", "目次・場面"),
-        Books => ("书架", "Bookshelf", "本棚"),
+        Books => ("换一本书", "Change book", "本を選ぶ"),
         Gallery => ("结局收藏", "Endings", "結末の記録"),
         Language => ("配音和字幕", "Voice & captions", "音声・字幕"),
         Speed => ("朗读速度", "Reading speed", "再生速度"),
         Mute => ("声音", "Sound", "音声"),
-        Flow => ("章节连播", "Continue to next chapter", "次の章へ自動再生"),
+        Flow => ("章节连播", "Auto-play chapters", "次の章へ自動再生"),
         Restart => ("从头开始", "Read from the start", "最初から"),
-        Guide => ("操作说明", "Controls", "操作方法"),
+        Guide => ("按键说明", "Controls", "操作方法"),
         Exit => ("保存并退出", "Save & exit", "保存して終了"),
     };
     local(lang, zh, en, ja)
@@ -61,53 +61,49 @@ pub const GUIDE: [(&str, &str, [&str; 3]); 9] = [
         "A",
         "Space / Enter",
         [
-            "播放、暂停、确认选择",
-            "Play, pause or confirm",
+            "播放、暂停、确定",
+            "Play, pause, confirm",
             "再生・一時停止・決定",
         ],
     ),
     (
         "B",
         "Backspace",
-        ["阅读菜单、返回", "Menu or back", "メニュー・戻る"],
+        ["打开菜单、返回", "Menu or back", "メニュー・戻る"],
+    ),
+    ("START", "P", ["打开目录", "Open chapters", "目次を開く"]),
+    (
+        "X",
+        "I",
+        ["切换语言", "Change language", "言語を切り替える"],
     ),
     (
-        "<  >",
+        "Y",
+        "U",
+        ["打开或关闭声音", "Sound on or off", "音声のオン・オフ"],
+    ),
+    (
+        "LR",
         "Left / Right",
-        [
-            "前后句、选择段落",
-            "Previous / next line or passage",
-            "前後の文・場面を選択",
-        ],
+        ["前后换句、选段", "Line or passage", "文の移動・場面選択"],
     ),
     (
-        "+",
+        "UD",
         "Up / Down",
         [
             "调整语速、移动光标",
-            "Speed or move selection",
-            "再生速度・選択を移動",
+            "Speed or selection",
+            "速度・項目の選択",
         ],
     ),
     (
-        "L  R",
+        "L R",
         "Q / E",
-        [
-            "前后段落、翻页",
-            "Previous / next passage or page",
-            "前後の場面・ページ送り",
-        ],
-    ),
-    ("X", "I", ["切换语种", "Change language", "言語を切替"]),
-    ("Y", "U", ["切换静音", "Mute or unmute", "消音切替"]),
-    (
-        "Start",
-        "P",
-        ["目录与选段", "Chapters & passages", "目次・場面"],
+        ["换段、翻页", "Passage or page", "場面・ページ送り"],
     ),
     (
-        "Select",
+        "SELECT",
         "O",
-        ["回到上一次选择", "Return to last choice", "前の分岐に戻る"],
+        ["回到上一次分岔", "Last choice", "前の分岐に戻る"],
     ),
 ];

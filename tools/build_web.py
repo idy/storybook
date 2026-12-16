@@ -198,7 +198,7 @@ def files_for(roots, *, xhs=False, mp3=False, gizlet=False, ratio=0.62, quality=
     notices = {p: (PROJECT / p).read_bytes() for p in ('LICENSE', 'ASSETS.md') if (PROJECT / p).is_file()}
     credits = [notices['LICENSE'].decode('utf-8')]
     if xhs:
-        credits.insert(0, 'Storybook · ' + title + '\n' + books[0]['author']['en'] +
+        credits.insert(0, 'Shadow Theatre · ' + title + '\n' + books[0]['author']['en'] +
                        '\nIllustrations use OpenAI image generation. Voices use Forge and Doubao Seed TTS 2.0. Timing uses Qwen3 ForcedAligner. Sound effects are procedurally generated.')
     elif 'ASSETS.md' in notices:
         credits.insert(0, notices['ASSETS.md'].decode('utf-8'))

@@ -36,11 +36,13 @@ const data=(name,mime)=>'data:image/'+mime+';base64,'+fs.readFileSync(name).toSt
    c.restore()
   }
   const vignette=c.createLinearGradient(0,540,0,1080);vignette.addColorStop(0,'#071b2200');vignette.addColorStop(.6,'#05191fc5');vignette.addColorStop(1,'#061922fd');c.fillStyle=vignette;c.fillRect(0,540,1920,540);
-  c.textAlign='center';c.font='bold 183px Georgia,serif';c.shadowColor='#06131f';c.shadowBlur=18;c.shadowOffsetY=9;c.fillStyle='#ffe6a3';c.fillText('Storybook',960,916);c.shadowColor='transparent';
+  c.textAlign='center';c.font='bold 166px Georgia,serif';
+  const title='Shadow Theatre',width=Math.min(1500,c.measureText(title).width);
+  c.shadowColor='#06131f';c.shadowBlur=18;c.shadowOffsetY=9;c.fillStyle='#ffe6a3';c.fillText(title,960,916,width);c.shadowColor='transparent';
   c.strokeStyle='#fed586';c.lineWidth=3;
   for(const d of [34,45])c.strokeRect(d,d,1920-d*2,1080-d*2);
   for(const x of [40,1880])for(const y of [40,1040])star(x,y,14);
-  for(const x of [465,1455])star(x,868,12);
+  for(const side of [-1,1])star(960+side*(width/2+54),863,12);
   star(960,977,12);
   for(const side of [-1,1]){c.beginPath();c.moveTo(960+side*35,977);c.lineTo(960+side*345,977);c.stroke()}
   return {icon,cover:scene.toDataURL()};

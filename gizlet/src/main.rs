@@ -1,4 +1,4 @@
-//! Storybook — native handheld and desktop reading room.
+//! Shadow Theatre — native handheld and desktop reading room.
 #![cfg_attr(all(windows, not(debug_assertions)), windows_subsystem = "windows")]
 mod audio;
 mod book;
@@ -73,7 +73,7 @@ impl Display {
                 }
                 glfwInitHint(0x0005_1002, 0);
             }
-            rl::InitWindow(w, h, c"Storybook".as_ptr());
+            rl::InitWindow(w, h, c"Shadow Theatre".as_ptr());
             if !rl::IsWindowReady() || rl::rlGetShaderIdDefault() == 0 {
                 return Err("Display initialization failed".into());
             }
@@ -314,7 +314,7 @@ fn main() {
         env::set_var("mesa_glthread", "false");
     }
     if let Err(e) = run() {
-        eprintln!("Storybook: {e}");
+        eprintln!("Shadow Theatre: {e}");
         std::process::exit(1);
     }
 }

@@ -1,10 +1,10 @@
-# Storybook · 故事剧场
+# Shadow Theatre · 剪影戏 · 影絵劇
 
 An interactive read-along theatre for Gizlet handhelds, macOS, Windows and browsers. Two players interpret the same illustrated stories, gesture tracks and timestamped voices. All book assets are local.
 
 [Open the Gizlet Store](https://gizlet.io/github.com/idy/storybook) · [Play online](https://gizlet.io/play/github.com/idy/storybook) · [Releases](https://github.com/idy/storybook/releases)
 
-![Storybook cover](store/cover.png)
+![Shadow Theatre cover](store/cover.png)
 
 ## Read
 
@@ -12,6 +12,8 @@ An interactive read-along theatre for Gizlet handhelds, macOS, Windows and brows
 * **The Tide Bell** is a short, independent story about a duck calling a boat home. Open the bookshelf to switch books. Each book has its own progress.
 * Read along with the recorded narration in Chinese, English or Japanese. Each spoken character or word lights up. Switch languages on the same line, adjust the speed between 0.75× and 1.5× or turn off the sound.
 * Choose the interactive route to revisit a decision. Returning to a fork restores your clues as they were then. A completed ending remains in your gallery.
+
+The native reader uses large captions and high-contrast button prompts. Pause to see the language, speed and playback time. Menus and the chapter directory show up to five entries at a time. The application ID stays `io.github.idy.storybook`, so existing bookmarks and endings carry over.
 
 On a handheld, use A to start, pause or confirm, B to open the menu or go back, left/right to move through the story, up/down for options or speed, L/R for passages, X for language, Y for sound, Start for chapters and Select for the previous decision. Desktop keyboard and controller bindings come from Gizlet's input settings. The standalone browser also supports touch and [keyboard shortcuts](engine/README.md).
 
