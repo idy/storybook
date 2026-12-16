@@ -86,6 +86,7 @@ jobs:
           ref: fa2b3626ebbae174829ede3bf3805324e5bbbe85
           path: input-sdk
           persist-credentials: false
+      - run: python3 tests/listing.py --head
       - name: Check stories and install Chromium
         run: |
           node tests/web/score.cjs data/verne data/tide

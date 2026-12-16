@@ -10,10 +10,10 @@ color = "#174C4D"
 license = "MIT"
 runtime = 1
 icon = "store/icon.png"
-cover = "store/cover.png"
+cover = "store/listing/cover.jpg"
 screenshots = [
-  "store/soup.png", "store/fork.png", "store/voyage.png",
-  "store/choice.png", "store/library.png", "store/gallery.png",
+  "store/listing/soup.jpg", "store/listing/fork.jpg", "store/listing/voyage.jpg",
+  "store/listing/choice.jpg", "store/listing/library.jpg", "store/listing/gallery.jpg",
 ]
 
 [names]
