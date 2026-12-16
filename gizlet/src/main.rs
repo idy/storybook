@@ -306,6 +306,13 @@ fn read_book(
 }
 
 fn main() {
+    // Runtime 1 on the R36S can tear down the DRM surface while Mesa's
+    // GL worker still uses it. Keep rendering on the main thread. Set this
+    // before raylib starts any graphics or audio threads, for this app only.
+    #[cfg(feature = "gizlet-os")]
+    if env::var_os("mesa_glthread").is_none() {
+        env::set_var("mesa_glthread", "false");
+    }
     if let Err(e) = run() {
         eprintln!("Storybook: {e}");
         std::process::exit(1);
