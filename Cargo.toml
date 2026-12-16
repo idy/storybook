@@ -1,0 +1,32 @@
+[package]
+name = "storybook"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Interactive multilingual picture-book theatre for Gizlet"
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "storybook"
+path = "gizlet/src/main.rs"
+
+[features]
+gizlet-os = ["raylib-sys/nobuild", "gizlet-device-input/evdev"]
+
+[dependencies]
+gizlet-device-input = { git = "https://github.com/gizlet/device-input", tag = "v2.1.0", features = ["raylib"] }
+raylib-sys = "=6.0.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+zune-jpeg = "0.5"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+ttf-parser = "0.25"
+
+[profile.release]
+lto = "thin"
+strip = true

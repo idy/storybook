@@ -1,0 +1,390 @@
+{
+  "backgrounds": {
+    "beach": "art/bg/beach.jpg",
+    "bell": "art/bg/bell.jpg",
+    "bones": "art/bg/bones.jpg",
+    "canal": "art/bg/canal.jpg",
+    "crater": "art/bg/crater.jpg",
+    "crystal": "art/bg/crystal.jpg",
+    "fire": "art/bg/fire.jpg",
+    "forest": "art/bg/forest.jpg",
+    "fork": "art/bg/fork.jpg",
+    "fungi": "art/bg/fungi.jpg",
+    "galley": "art/bg/galley.jpg",
+    "gem": "art/bg/gem.jpg",
+    "hall": "art/bg/hall.jpg",
+    "island": "art/bg/island.jpg",
+    "lava": "art/bg/lava.jpg",
+    "lavafield": "art/bg/lavafield.jpg",
+    "lodge": "art/bg/lodge.jpg",
+    "ocean": "art/bg/ocean.jpg",
+    "port": "art/bg/port.jpg",
+    "river": "art/bg/river.jpg",
+    "shaft": "art/bg/shaft.jpg",
+    "ship": "art/bg/ship.jpg",
+    "storm": "art/bg/storm.jpg",
+    "stream": "art/bg/stream.jpg",
+    "summit": "art/bg/summit.jpg",
+    "village": "art/bg/village.jpg"
+  },
+  "props": {
+    "cipher": "art/props/cipher.png",
+    "compass": "art/props/compass.png",
+    "flask": "art/props/flask.png",
+    "fossil": "art/props/fossil.png",
+    "iceland": "art/props/iceland.png",
+    "letter": "art/props/letter.png",
+    "map": "art/props/map.png",
+    "north": "art/props/north.png",
+    "reverse": "art/props/reverse.png",
+    "scroll": "art/props/scroll.png",
+    "skull": "art/props/skull.png",
+    "spinning": "art/props/spinning.png",
+    "thermal": "art/props/thermal.png",
+    "thermal15": "art/props/thermal15.png",
+    "watch": "art/props/watch.png"
+  },
+  "actors": {
+    "axel": {
+      "sheet": "art/actors/axel.png",
+      "rig": "art/actors/axel.json",
+      "scale": 1.105,
+      "flip": false,
+      "name": {
+        "zh": "阿克塞尔",
+        "en": "Axel",
+        "ja": "アクセル"
+      }
+    },
+    "cook": {
+      "sheet": "art/actors/cook.png",
+      "rig": "art/actors/cook.json",
+      "scale": 1.67,
+      "flip": false,
+      "name": {
+        "zh": "玛尔塔",
+        "en": "Martha",
+        "ja": "マルタ"
+      }
+    },
+    "prof": {
+      "sheet": "art/actors/prof.png",
+      "rig": "art/actors/prof.json",
+      "scale": 1.233,
+      "flip": false,
+      "name": {
+        "zh": "利登布洛克教授",
+        "en": "Professor Lidenbrock",
+        "ja": "リーデンブロック教授"
+      }
+    },
+    "hans": {
+      "sheet": "art/actors/hans.png",
+      "rig": "art/actors/hans.json",
+      "scale": 1.19,
+      "flip": false,
+      "name": {
+        "zh": "汉斯",
+        "en": "Hans",
+        "ja": "ハンス"
+      }
+    },
+    "grauben": {
+      "sheet": "art/actors/grauben.png",
+      "rig": "art/actors/grauben.json",
+      "scale": 1.13,
+      "flip": false,
+      "name": {
+        "zh": "格劳本",
+        "en": "Graüben",
+        "ja": "グラウベン"
+      }
+    },
+    "relic": {
+      "sheet": "art/actors/relic.png",
+      "rig": "art/actors/relic.json",
+      "scale": 1.45,
+      "flip": false,
+      "name": {
+        "zh": "萨克努塞姆",
+        "en": "Saknussemm",
+        "ja": "サクヌッセンム"
+      }
+    },
+    "museum": {
+      "sheet": "art/actors/museum.png",
+      "rig": "art/actors/museum.json",
+      "scale": 1.54,
+      "flip": false,
+      "name": {
+        "zh": "学者",
+        "en": "Scholar",
+        "ja": "学者"
+      }
+    },
+    "captain": {
+      "sheet": "art/actors/captain.png",
+      "rig": "art/actors/captain.json",
+      "scale": 1.51,
+      "flip": false,
+      "name": {
+        "zh": "船长",
+        "en": "Captain",
+        "ja": "船長"
+      }
+    },
+    "governor": {
+      "sheet": "art/actors/governor.png",
+      "rig": "art/actors/governor.json",
+      "scale": 1.7,
+      "flip": false,
+      "name": {
+        "zh": "总督",
+        "en": "Governor",
+        "ja": "総督"
+      }
+    },
+    "mayor": {
+      "sheet": "art/actors/mayor.png",
+      "rig": "art/actors/mayor.json",
+      "scale": 1.71,
+      "flip": false,
+      "name": {
+        "zh": "市长",
+        "en": "Mayor",
+        "ja": "市長"
+      }
+    },
+    "teacher": {
+      "sheet": "art/actors/teacher.png",
+      "rig": "art/actors/teacher.json",
+      "scale": 1.62,
+      "flip": false,
+      "name": {
+        "zh": "弗里德里克松",
+        "en": "Fridriksson",
+        "ja": "フリドリクソン"
+      }
+    },
+    "ferry": {
+      "sheet": "art/actors/ferry.png",
+      "rig": "art/actors/ferry.json",
+      "scale": 1.49,
+      "flip": false,
+      "name": {
+        "zh": "船夫",
+        "en": "Ferryman",
+        "ja": "渡し守"
+      }
+    },
+    "farmer": {
+      "sheet": "art/actors/farmer.png",
+      "rig": "art/actors/farmer.json",
+      "scale": 1.56,
+      "flip": false,
+      "name": {
+        "zh": "农夫",
+        "en": "Farmer",
+        "ja": "農夫"
+      }
+    },
+    "pastor": {
+      "sheet": "art/actors/pastor.png",
+      "rig": "art/actors/pastor.json",
+      "scale": 1.6,
+      "flip": false,
+      "name": {
+        "zh": "牧师",
+        "en": "Pastor",
+        "ja": "牧師"
+      }
+    },
+    "hostess": {
+      "sheet": "art/actors/hostess.png",
+      "rig": "art/actors/hostess.json",
+      "scale": 1.52,
+      "flip": false,
+      "name": {
+        "zh": "女主人",
+        "en": "Hostess",
+        "ja": "女主人"
+      }
+    },
+    "porter": {
+      "sheet": "art/actors/porter.png",
+      "rig": "art/actors/porter.json",
+      "scale": 1.48,
+      "flip": false,
+      "name": {
+        "zh": "脚夫",
+        "en": "Porter",
+        "ja": "荷運び"
+      }
+    },
+    "herder": {
+      "sheet": "art/actors/herder.png",
+      "rig": "art/actors/herder.json",
+      "scale": 1.76,
+      "flip": false,
+      "name": {
+        "zh": "牧人",
+        "en": "Herdsman",
+        "ja": "牧人"
+      }
+    },
+    "child": {
+      "sheet": "art/actors/child.png",
+      "rig": "art/actors/child.json",
+      "scale": 1.66,
+      "flip": false,
+      "name": {
+        "zh": "牧童",
+        "en": "Shepherd boy",
+        "ja": "羊飼いの少年"
+      }
+    },
+    "fisher": {
+      "sheet": "art/actors/fisher.png",
+      "rig": "art/actors/fisher.json",
+      "scale": 1.48,
+      "flip": true,
+      "name": {
+        "zh": "渔夫",
+        "en": "Fisherman",
+        "ja": "漁師"
+      }
+    },
+    "books": {
+      "sheet": "art/actors/books.png",
+      "rig": "art/actors/books.json",
+      "scale": 1.56,
+      "flip": false,
+      "name": {
+        "zh": "书商",
+        "en": "Bookseller",
+        "ja": "古本屋"
+      }
+    },
+    "driver": {
+      "sheet": "art/actors/driver.png",
+      "rig": "art/actors/driver.json",
+      "scale": 1.42,
+      "flip": false,
+      "name": {
+        "zh": "车夫",
+        "en": "Coachman",
+        "ja": "御者"
+      }
+    },
+    "soup": {
+      "sheet": "art/actors/soup.png",
+      "rig": "art/actors/soup.json",
+      "scale": 1.42,
+      "flip": false,
+      "name": {
+        "zh": "农妇",
+        "en": "Farm cook",
+        "ja": "農家の女性"
+      }
+    },
+    "daughter": {
+      "sheet": "art/actors/daughter.png",
+      "rig": "art/actors/daughter.json",
+      "scale": 1.69,
+      "flip": false,
+      "name": {
+        "zh": "小女儿",
+        "en": "Daughter",
+        "ja": "娘"
+      }
+    },
+    "deck": {
+      "sheet": "art/actors/deck.png",
+      "rig": "art/actors/deck.json",
+      "scale": 1.48,
+      "flip": false,
+      "name": {
+        "zh": "水手",
+        "en": "Sailor",
+        "ja": "船乗り"
+      }
+    },
+    "aunt": {
+      "sheet": "art/actors/aunt.png",
+      "rig": "art/actors/aunt.json",
+      "scale": 1.39,
+      "flip": false,
+      "name": {
+        "zh": "亲戚",
+        "en": "Aunt",
+        "ja": "叔母"
+      }
+    },
+    "pony": {
+      "sheet": "art/actors/pony.png",
+      "rig": "art/actors/pony.json",
+      "scale": 0.8811,
+      "flip": false,
+      "name": {
+        "zh": "小马",
+        "en": "Pony",
+        "ja": "小馬"
+      }
+    },
+    "eider": {
+      "sheet": "art/actors/eider.png",
+      "rig": "art/actors/eider.json",
+      "scale": 0.801,
+      "flip": false,
+      "name": {
+        "zh": "绒鸭",
+        "en": "Eider",
+        "ja": "ケワタガモ"
+      }
+    },
+    "fish": {
+      "sheet": "art/actors/fish.png",
+      "rig": "art/actors/fish.json",
+      "scale": 0.9256,
+      "flip": false,
+      "name": {
+        "zh": "古鱼",
+        "en": "Armoured fish",
+        "ja": "甲冑魚"
+      }
+    },
+    "itchy": {
+      "sheet": "art/actors/itchy.png",
+      "rig": "art/actors/itchy.json",
+      "scale": 0.9256,
+      "flip": false,
+      "name": {
+        "zh": "鱼龙",
+        "en": "Ichthyosaur",
+        "ja": "魚竜"
+      }
+    },
+    "plesio": {
+      "sheet": "art/actors/plesio.png",
+      "rig": "art/actors/plesio.json",
+      "scale": 0.9033,
+      "flip": false,
+      "name": {
+        "zh": "蛇颈龙",
+        "en": "Plesiosaur",
+        "ja": "首長竜"
+      }
+    },
+    "mastodon": {
+      "sheet": "art/actors/mastodon.png",
+      "rig": "art/actors/mastodon.json",
+      "scale": 0.9701,
+      "flip": false,
+      "name": {
+        "zh": "乳齿象",
+        "en": "Mastodon",
+        "ja": "マストドン"
+      }
+    }
+  }
+}

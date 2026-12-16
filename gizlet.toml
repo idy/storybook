@@ -1,0 +1,103 @@
+id = "io.github.idy.storybook"
+name = "Storybook"
+version = "0.1.0"
+kind = "app"
+category = "app"
+platform = "native"
+subcategories = ["reading", "learning"]
+description = "Read Journey to the Centre of the Earth as a moving paper theatre. Follow the narration in Chinese, English or Japanese across 45 chapters, or choose your own path to one of twelve endings. Includes a short second book, The Tide Bell."
+color = "#174C4D"
+license = "MIT"
+runtime = 1
+icon = "store/icon.png"
+cover = "store/cover.png"
+screenshots = [
+  "store/soup.png", "store/fork.png", "store/voyage.png",
+  "store/choice.png", "store/library.png", "store/gallery.png",
+]
+
+[names]
+zh-CN = "故事剧场"
+ja = "物語の劇場"
+
+[descriptions]
+zh-CN = "跟着提灯走进《地心游记》的纸偶剧场。45 章中英日配音，中文逐字、英日逐词高亮。可连读正篇，也可自己选路，体验十二种结局。另收录原创短篇《潮汐铃》。"
+ja = "手提げランプの光をたどる『地底旅行』全45章の紙人形劇。日本語、中国語、英語の朗読に合わせて字幕が光ります。原作に沿って読み進めるほか、選択によって12の結末を楽しめます。短編『潮の鈴』も収録。"
+
+[links]
+website = "https://github.com/idy/storybook"
+
+[about]
+en = "store/about.en.md"
+zh-CN = "store/about.zh-CN.md"
+ja = "store/about.ja.md"
+
+[[controls]]
+button = "dpad"
+action = "Pick a menu item, seek by line or adjust reading speed"
+actions = { zh-CN = "选择菜单项、逐句前后跳转或调节朗读速度", ja = "項目を選択・台詞の移動・速度の調整" }
+
+[[controls]]
+button = "a"
+action = "Start, play, pause or confirm a choice"
+actions = { zh-CN = "开始、播放、暂停或确认选择", ja = "開始・再生・一時停止・決定" }
+
+[[controls]]
+button = "b"
+action = "Open the reading menu or go back"
+actions = { zh-CN = "打开阅读菜单或返回", ja = "読書メニュー・戻る" }
+
+[[controls]]
+button = "x"
+action = "Switch language"
+actions = { zh-CN = "切换语言", ja = "言語の切り替え" }
+
+[[controls]]
+button = "y"
+action = "Mute or restore sound"
+actions = { zh-CN = "切换静音", ja = "音声のオン・オフ" }
+
+[[controls]]
+button = "l"
+action = "Previous passage or page"
+actions = { zh-CN = "上一段或上一页", ja = "前の場面・前のページ" }
+
+[[controls]]
+button = "r"
+action = "Next passage or page"
+actions = { zh-CN = "下一段或下一页", ja = "次の場面・次のページ" }
+
+[[controls]]
+button = "start"
+action = "Open the chapter directory"
+actions = { zh-CN = "打开目录选段", ja = "目次を開く" }
+
+[[controls]]
+button = "select"
+action = "Return to the previous decision"
+actions = { zh-CN = "回到上一个分岔", ja = "前の選択に戻る" }
+
+[[packages]]
+target = "aarch64-unknown-linux-gnu"
+tier = "lite"
+entry = "bin/storybook"
+
+[[packages]]
+target = "aarch64-apple-darwin"
+tier = "full"
+entry = "bin/storybook"
+
+[[packages]]
+target = "x86_64-apple-darwin"
+tier = "full"
+entry = "bin/storybook"
+
+[[packages]]
+target = "x86_64-pc-windows-msvc"
+tier = "full"
+entry = "bin/storybook.exe"
+
+[[packages]]
+target = "wasm32-unknown-emscripten"
+tier = "full"
+entry = "index.html"

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" class="@@MODE@@">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="generator" content="Storybook Reader v1">
+<title>@@TITLE@@</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="room">
+  <header>
+    <div id="signature"><svg width="36" height="32" viewBox="0 0 37 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45">
+      <path d="M18.5 28C14 24 8 23 2 24V8l3 .1m13.5 20C23 24 29 23 35 24V8l-3 .1"/>
+      <path d="M18.5 27C15 22 10 20.5 6 20V4.5c3 .3 5 1.2 7 2.7M18.5 27C22 22 27 20.5 31 20V4.5c-3 .3-5 1.2-7 2.7M18.5 17v10"/>
+      <path d="M18.5 1q.6 6.4 5.7 7.5-5.1 1.1-5.7 7.5-.6-6.4-5.7-7.5 5.1-1.1 5.7-7.5" stroke="none" fill="currentColor"/>
+    </svg>Storybook</div>
+    <select id="books" hidden></select>
+    <div class="modes" id="modes" hidden>
+      <button id="story"></button><button id="explore"></button>
+    </div>
+  </header>
+  <section id="player">
+    <div id="stage">
+      <canvas id="canvas" width="1280" height="720" aria-hidden="true"></canvas>
+      <div id="fade"></div>
+      <svg id="frame" viewBox="0 0 1280 720" aria-hidden="true">@@FRAME@@</svg>
+      <div id="jacket">
+        <div id="author"></div>
+        <h1 id="title">@@TITLE@@</h1>
+        <div class="gilt"><i></i><svg viewBox="0 0 120 24" aria-hidden="true"><path d="M2 12h29l14-5 15 5-15 5-14-5M118 12H89L75 7l-15 5 15 5 14-5M60 0l6 9 8 3-8 3-6 9-6-9-8-3 8-3z" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M60 5l4 7-4 7-4-7zM27 12l-5 3-5-3 5-3zM93 12l5 3 5-3-5-3z" fill="currentColor"/></svg><i></i></div>
+        <h2><small id="chapter"></small><span id="subtitle"></span></h2>
+      </div>
+      <button id="curtain" data-state="cover"><span id="badge"><span id="label">▶ Begin</span></span></button>
+      <button id="hotspot" hidden><img alt=""><span></span></button>
+      <div id="line" aria-live="polite" hidden><div class="speaker"><i></i><b id="name"></b><i></i></div><div id="speech"></div></div>
+    </div>
+    <div id="decision" hidden><h2 id="prompt"></h2><div id="options"></div></div>
+    <div id="ribbon">
+      <div id="rail"><input id="seek" min="0" max="100" step="1" type="range" value="0"><div id="ticks"></div></div>
+      <div id="bar">
+        <button id="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="symbol" d="M6 3L21 12 6 21Z"/></svg></button>
+        <button id="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2v14H4zM19 5V19L8 12Z"/></svg></button>
+        <button id="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5h2v14h-2zM5 5V19l11-7Z"/></svg></button>
+        <output id="clock"></output>
+        <button id="library" class="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.65" d="M2 4Q7 2 12 5T22 4V20Q17 18 12 21T2 20ZM12 5v16"/></svg><span></span></button>
+        <button id="list"><span></span><b>⌃</b></button>
+        <div class="spacer"></div>
+        <button id="sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8H7L13 3V21L7 16H3Z"/><path id="waves" d="M16 8Q20 12 16 16M19 5Q26 12 19 19" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span></span></button>
+        <button id="flow" class="button"></button>
+        <select id="pace"><option value="0.75">0.75×</option><option value="1" selected>1.0×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select>
+        <select id="lang"></select>
+        <button id="more">•••</button>
+        <button id="wide" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <button id="undo" hidden></button><button id="restart"></button><span id="inventory"></span>
+    <button id="gallery" hidden></button><button id="about"></button><a id="original" target="_blank" rel="noopener noreferrer" hidden></a>
+  </footer>
+  <div id="message" hidden role="status"></div>
+  <div id="overlay" hidden>
+    <section id="menu" role="dialog" aria-modal="true" aria-labelledby="menuTitle">
+      <div class="heading"><div><p id="edition"></p><h2 id="menuTitle"></h2></div><button id="close">×</button></div>
+      <div id="leaves"></div>
+      <pre id="credits" hidden>@@CREDITS@@</pre>
+      <div class="bottom"><button id="earlier">←</button><span id="page"></span><button id="later">→</button></div>
+    </section>
+  </div>
+  <audio preload="auto" id="voice" playsinline></audio>
+</main>
+<script src="./books.js"></script>
+<script src="./score.js"></script>
+<script src="./stage.js"></script>
+<script src="./reader.js"></script>
+@@PLATFORM@@
+</body>
+</html>

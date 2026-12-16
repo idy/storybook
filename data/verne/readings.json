@@ -1,0 +1,1966 @@
+[
+  {
+    "id": "01-0",
+    "scenes": [
+      "c01s01",
+      "c01s02",
+      "c01s03"
+    ],
+    "spoken": {
+      "zh": "一八六三年五月二十四日，星期天。汉堡圣米迦勒教堂刚敲过一点半，我就听见了那阵急促的脚步声。",
+      "en": "Sunday, the twenty-fourth of May, eighteen sixty-three. The bell of Saint Michael’s in Hamburg had just struck half past one when I heard those hurried footsteps.",
+      "ja": "せんはっぴゃくろくじゅうさんねん、ごがつにじゅうよっか、にちようび。ハンブルクのせいミヒャエルきょうかいがいちじはんを告げたとたん、あのせわしない足音が聞こえてきた。"
+    }
+  },
+  {
+    "id": "01-1",
+    "scenes": [
+      "c01s04",
+      "c01s05",
+      "c01s06",
+      "c01s07"
+    ],
+    "spoken": {
+      "zh": "玛尔塔从厨房探出半个头。锅里的汤刚冒第一个泡，利登布洛克教授怎么就回来了？她一溜烟躲了进去，把我留在过道上。",
+      "en": "Martha peered out of the kitchen. The soup had barely begun to bubble. What was Professor Lidenbrock doing home already? She vanished, leaving me alone in the hall.",
+      "ja": "だいどころからマルタが顔を出した。スープがやっと煮立ったところなのに、もう教授がお帰り？彼女は引っ込み、廊下に僕だけが残された。"
+    }
+  },
+  {
+    "id": "01-2",
+    "scenes": [
+      "c01s08",
+      "c01s09",
+      "c01s10",
+      "c01s11"
+    ],
+    "spoken": {
+      "zh": "我们家在国王街十九号，半木半砖，尖山墙下面就是运河。门一开，手杖滚下楼梯，大帽子飞上了桌。",
+      "en": "Our house at number nineteen, half timber and half brick, leaned over a canal. The door flew open. A cane tumbled downstairs. A great hat landed on the table.",
+      "ja": "うんがに面したケーニヒ通り十九番地。木とれんがの家の扉が開くなり、つえが階段を転がり、大きな帽子が卓上へ飛んだ。"
+    }
+  },
+  {
+    "id": "01-3",
+    "scenes": [
+      "c01s12",
+      "c01s13",
+      "c01s14"
+    ],
+    "spoken": {
+      "zh": "我叫阿克塞尔，是教授的侄子，也是他的矿物学助手。叔叔做什么都嫌慢，连花盆里的小苗，他都要伸手拔一拔，好叫它们快点长高。",
+      "en": "I’m Axel, his nephew and his assistant in mineralogy. Nothing grew fast enough for my uncle. Every morning he gave his seedlings a little tug to help them along.",
+      "ja": "僕はアクセル。教授の甥で、鉱物学の助手も務めている。せっかちな叔父さんは、鉢植えの芽まで、早く伸びろと毎朝引っ張るんだ。"
+    }
+  },
+  {
+    "id": "01-4",
+    "scenes": [
+      "c01s15",
+      "c01s16"
+    ],
+    "spoken": {
+      "zh": "阿克塞尔，跟我进书房来！……怎么，你还没到吗？",
+      "en": "Axel, come along to my study! Well? Aren’t you here yet?",
+      "ja": "アクセル、書斎へ来なさい！……おや、まだ来ていないのかね？"
+    }
+  },
+  {
+    "id": "01-5",
+    "scenes": [
+      "c01s17",
+      "c01s18",
+      "c01s19"
+    ],
+    "spoken": {
+      "zh": "你看，他连我从过道跑到书房的这几步都等不及。我赶紧推开门。那间屋子里，几千块石头，比我安静得多。",
+      "en": "He couldn’t even wait the few seconds it took me to cross the hall. I hurried in. A few thousand stones kept much quieter than I did.",
+      "ja": "ほら、廊下を渡るほんの数秒も待てない。僕は急いで扉を開けた。部屋の中で何千もの石が、僕よりずっとおとなしくしていた。"
+    }
+  },
+  {
+    "id": "02-0",
+    "scenes": [
+      "c02s01",
+      "c02s02",
+      "c02s03",
+      "c02s04"
+    ],
+    "spoken": {
+      "zh": "书房里每一块矿石都有自己的标签。我从小就给它们掸灰。可叔叔今天连看都没看它们一眼，他整个人陷在天鹅绒扶手椅里。",
+      "en": "Every mineral in the study had its own label. I’d dusted them since childhood. Today Uncle spared them not a glance. He was buried in his velvet armchair.",
+      "ja": "書斎の鉱物には一つずつ名札がついている。小さいころから僕がほこりを払ってきた石だ。今日は叔父さん、石には目もくれず、ビロードの椅子に沈んでいた。"
+    }
+  },
+  {
+    "id": "02-1",
+    "scenes": [
+      "c02s05",
+      "c02s06",
+      "c02s07"
+    ],
+    "spoken": {
+      "zh": "他在一家旧书店淘到一本小书。他把书合上，又打开，翻来覆去地试，好像刚买到一只会听口令的小狗。",
+      "en": "He’d found a little volume at a second-hand bookseller’s. He shut it, opened it, shut it again, quite as delighted as if he’d bought a puppy that knew tricks.",
+      "ja": "ふるほんやで小さな一冊を見つけたのだ。閉じては開き、また閉じる。芸のできる子犬が来たときのような喜びようだった。"
+    }
+  },
+  {
+    "id": "02-2",
+    "scenes": [
+      "c02s08",
+      "c02s09"
+    ],
+    "spoken": {
+      "zh": "瞧这书脊，七百年了，连条裂缝也没有！翻到哪页，它就在那页等着你。合上呢？你看，严丝合缝！",
+      "en": "Look at the spine! Seven centuries, and not a crack. Open it anywhere and it waits on that very page. Now close it. A perfect fit!",
+      "ja": "この背を見たまえ。七百年たってもひび一つない！どこを開いてもそのまま待ってくれる。閉じれば、ほら、ぴったりだ！"
+    }
+  },
+  {
+    "id": "02-3",
+    "scenes": [
+      "c02s10",
+      "c02s11",
+      "c02s12",
+      "c02s13"
+    ],
+    "spoken": {
+      "zh": "那是冰岛人斯诺里的《挪威列王传》。我才问了句是不是德文译本，叔叔就从椅子里弹了起来。原来这是用卢恩字母写的冰岛文手稿。",
+      "en": "It was Snorri’s chronicle of the kings of Norway. When I asked if it was a German translation, Uncle nearly sprang out of his chair. An Icelandic manuscript, written in runes!",
+      "ja": "アイスランドのスノッリが書いたノルウェー王の物語だ。ドイツ語訳ですかと聞いたら、叔父さんは飛び上がった。ルーン文字で書かれたアイスランド語の写本だった。"
+    }
+  },
+  {
+    "id": "02-4",
+    "scenes": [
+      "c02s14",
+      "c02s15",
+      "c02s16"
+    ],
+    "spoken": {
+      "zh": "就在这时，一小片脏兮兮的羊皮纸从书页间滑落在地。叔叔抢先捡起来，在桌上小心地展开。长五英寸，宽三英寸。",
+      "en": "Just then a grubby scrap of parchment slipped out and fell to the floor. Uncle snatched it up and smoothed it carefully on his desk. Five inches by three.",
+      "ja": "そのとき、汚れた羊皮紙が一枚、本から床に滑り落ちた。叔父さんはさっと拾って、机の上でそっと広げた。縦五インチ、横三インチ。"
+    }
+  },
+  {
+    "id": "02-5",
+    "scenes": [
+      "c02s17",
+      "c02s18",
+      "c02s19"
+    ],
+    "spoken": {
+      "zh": "他认识纸上的每个字母，却读不懂连起来的意思。玛尔塔来叫吃饭，叔叔竟然没来。我一个人吃着火腿蛋卷，心想，这张纸可真了不得。",
+      "en": "He knew every letter, yet couldn’t make sense of them together. Martha called us to dinner. For once he stayed away. Over my ham omelette I wondered what power that scrap possessed.",
+      "ja": "ひともじずつなら読めるのに、つなげると意味が通じない。マルタが食事を知らせても叔父さんは来なかった。ハム入りオムレツを食べながら、僕はあの紙の力に驚いた。"
+    }
+  },
+  {
+    "id": "03-0",
+    "scenes": [
+      "c03s01",
+      "c03s02",
+      "c03s03"
+    ],
+    "spoken": {
+      "zh": "叔叔报一个卢恩字母，我就写下对应的拉丁字母。一百三十二个，元音五十三个。纸上那几行新字，照样把我看得头晕。",
+      "en": "Uncle read out the runes. I wrote a Roman letter for each one. A hundred and thirty-two letters, fifty-three vowels. The new jumble made me just as dizzy.",
+      "ja": "おじさんがルーン文字を読み、僕がローマ字に置き換えた。百三十二文字のうち母音は五十三。書き直しても、目が回るばかりだった。"
+    }
+  },
+  {
+    "id": "03-1",
+    "scenes": [
+      "c03s04",
+      "c03s05",
+      "c03s06"
+    ],
+    "spoken": {
+      "zh": "书的扉页上有个快褪光的名字。阿尔内·萨克努塞姆，十六世纪的冰岛炼金术士。叔叔断定，是他打乱了拉丁文的字母次序。",
+      "en": "A name was fading on the flyleaf. Arne Saknussemm, an Icelandic alchemist of the sixteenth century. Uncle was certain the man had scrambled a message in Latin.",
+      "ja": "見返しに消えかけた名前があった。十六世紀のアイスランドの錬金術師、アルネ・サクヌッセンム。ラテン語の文字を並べ替えたのは彼だ、と叔父さんは言った。"
+    }
+  },
+  {
+    "id": "03-2",
+    "scenes": [
+      "c03s07",
+      "c03s08",
+      "c03s09"
+    ],
+    "spoken": {
+      "zh": "叔叔让我随便写句话试试。我瞟见墙上格劳本的画像，写下了对她的爱。等叔叔一列列念出来，我真想钻到桌子底下去。",
+      "en": "He asked me to try a sentence. Glancing up at Grauben’s portrait, I wrote that I loved her. When he read it back by columns, I wanted to crawl under the desk.",
+      "ja": "なにかいちぶん書けと言われ、壁のグラウベンの肖像を見て、彼女への思いを書いた。叔父さんが縦に読んだとき、机の下に隠れたくなった。"
+    }
+  },
+  {
+    "id": "03-3",
+    "scenes": [
+      "c03s10",
+      "c03s11",
+      "c03s12",
+      "c03s13"
+    ],
+    "spoken": {
+      "zh": "他差一点就发现我们偷偷订婚的事了。幸好他的心思全在密码上。试完最后一列，仍然读不通。他摔门出去，留下我和一桌子乱字。",
+      "en": "He almost discovered our secret engagement. Luckily for me, the cipher came first. Even the last column made no sense. He stormed out, leaving me alone with the letters.",
+      "ja": "内緒の婚約がばれるところだった。幸い、叔父さんは暗号に夢中だ。最後の列まで読んでもわからず、扉をたたきつけて出ていった。机には文字と僕が残された。"
+    }
+  },
+  {
+    "id": "04-0",
+    "scenes": [
+      "c04s01",
+      "c04s02",
+      "c04s03"
+    ],
+    "spoken": {
+      "zh": "叔叔不在，我把他排过的字母又念了一遍。这里蹦出一个冰字，那里蹦出一个先生。好几种语言在我的脑袋里打起架来。",
+      "en": "Alone, I read Uncle’s rearranged letters again. Ice here, sir there. Bits of several languages began arguing with each other inside my head.",
+      "ja": "おじさんが並べ替えた文字を一人で読んだ。ここに氷、そこに旦那さま。いくつもの言葉が頭の中でけんかを始めた。"
+    }
+  },
+  {
+    "id": "04-1",
+    "scenes": [
+      "c04s04",
+      "c04s05",
+      "c04s06"
+    ],
+    "spoken": {
+      "zh": "屋里闷极了。我抓起那张抄纸给自己扇风。纸背朝向我的一刹那，几个拉丁词突然从那堆乱字里冒了出来。",
+      "en": "It was stifling. I picked up my copy and fanned my face. For an instant the back of the sheet faced me, and Latin words leapt out of the jumble.",
+      "ja": "いきぐるしくなり、書き写した紙で顔をあおいだ。裏がこちらを向いた瞬間、ごちゃごちゃの中からラテン語の単語が浮かび上がった。"
+    }
+  },
+  {
+    "id": "04-2",
+    "scenes": [
+      "c04s07",
+      "c04s08",
+      "c04s09"
+    ],
+    "spoken": {
+      "zh": "我把纸放平，从最后一个字母往回读。才读完一遍，冷汗就下来了。叔叔若看见这段话，他准要去，而且准会捎上我。",
+      "en": "I laid the sheet flat and read backwards from the last letter. A cold sweat broke out. If Uncle saw this, he would go. And he would take me with him.",
+      "ja": "紙を置き、最後の文字から逆に読んだ。読み終えるころには冷や汗が流れていた。叔父さんが知ったら必ず行く。しかも僕を連れて。"
+    }
+  },
+  {
+    "id": "04-3",
+    "scenes": [
+      "c04s10",
+      "c04s11",
+      "c04s12"
+    ],
+    "spoken": {
+      "zh": "炉里还剩一点炭火。我捏着抄纸和羊皮纸，手已经伸出去了。忽然，门把手动了一下。叔叔回来了。",
+      "en": "A few coals still glowed. I held my copy and the parchment over the fire. My hand was already opening when the door handle turned. Uncle was back.",
+      "ja": "だんろにはまだ赤い炭が残っていた。写しとヨウヒシをつかんで火にかざす。指を開きかけたそのとき、扉の取っ手が動いた。おじさんだ。"
+    }
+  },
+  {
+    "id": "05-0",
+    "scenes": [
+      "c05s01",
+      "c05s02",
+      "c05s03"
+    ],
+    "spoken": {
+      "zh": "叔叔伏在桌上，写了又划，一夜都没歇。天亮了，家门还锁着，钥匙在他口袋里。厨房一点吃的也没有，玛尔塔更没办法出去买。",
+      "en": "All night Uncle wrote and crossed things out. Morning came. The front door was locked, the key in his pocket. The kitchen was bare, and Martha couldn’t get out to shop.",
+      "ja": "ひとばんじゅう、叔父さんは書いては消した。夜が明けても玄関には鍵がかかり、鍵は叔父さんのポケットだ。台所は空っぽで、マルタは買い物に出られない。"
+    }
+  },
+  {
+    "id": "05-1",
+    "scenes": [
+      "c05s04",
+      "c05s05",
+      "c05s06"
+    ],
+    "spoken": {
+      "zh": "我本来打算守口如瓶。可是看见他熬红的眼睛，再听听自己的肚子，唉。我指着抄纸的末尾，请叔叔从这一头念。",
+      "en": "I had sworn to keep quiet. Then I saw his bloodshot eyes and heard my stomach growl. I pointed to the last letter and asked him to start there.",
+      "ja": "黙っているつもりだった。でも、充血した叔父さんの目を見たら、お腹も鳴った。僕は写しの最後の文字を指さし、ここから読んでと言った。"
+    }
+  },
+  {
+    "id": "05-2",
+    "scenes": [
+      "c05s07",
+      "c05s08",
+      "c05s09",
+      "c05s10"
+    ],
+    "spoken": {
+      "zh": "七月来临之前，到斯奈菲尔火山去。找那道被斯卡塔里斯峰的影子碰到的火山口，沿它往下，就能抵达地心。萨克努塞姆说，他自己就到过那里！",
+      "en": "Before July, look for the crater of Sneffels touched by the shadow of Scartaris. Follow it down to the centre of the Earth. Saknussemm says he made the journey himself!",
+      "ja": "しちがつになる前にスネッフェルス火山へ行き、スカルタリスの影が触れる火口を下れ。地球の中心に至るだろう。サクヌッセンムは、自分で行ったと言っているぞ！"
+    }
+  },
+  {
+    "id": "05-3",
+    "scenes": [
+      "c05s11",
+      "c05s12",
+      "c05s13",
+      "c05s14"
+    ],
+    "spoken": {
+      "zh": "叔叔高兴得拿晶洞石玩起了杂耍。好容易坐定，他才发现自己饿了。吃过饭就替我收拾箱子，他说。我刚松了口气，他又回过头来。",
+      "en": "Uncle was so delighted he juggled his precious geodes. At last he sat down, hungry. I was to pack his trunk after dinner. Just as I breathed out, he turned back.",
+      "ja": "おじさんは大喜びで、大切な晶洞石でお手玉をした。ようやく腰を下ろし、食事のあとで荷造りをしてくれと言った。ほっとした僕を、叔父さんが振り返った。"
+    }
+  },
+  {
+    "id": "05-4",
+    "scenes": [
+      "c05s15",
+      "c05s16"
+    ],
+    "spoken": {
+      "zh": "还有你的箱子，阿克塞尔。",
+      "en": "And yours too, Axel.",
+      "ja": "きみのかばんもだよ、アクセル。"
+    }
+  },
+  {
+    "id": "06-0",
+    "scenes": [
+      "c06s01",
+      "c06s02",
+      "c06s03"
+    ],
+    "spoken": {
+      "zh": "我俯在冰岛地图上，顺着西岸往北找。一截瘦骨头似的半岛伸进海里，叔叔指着骨头尖上的斯奈菲尔火山。",
+      "en": "I leaned over the map of Iceland, following the west coast north. A bare bone jutted out to sea. At its tip Uncle pointed out Mount Sneffels.",
+      "ja": "アイスランドの地図に顔を寄せ、西海岸を北へたどった。骨のような半島の先を叔父さんが指した。スネッフェルス火山だ。"
+    }
+  },
+  {
+    "id": "06-1",
+    "scenes": [
+      "c06s04",
+      "c06s05",
+      "c06s06"
+    ],
+    "spoken": {
+      "zh": "阿克塞尔，山上有好几个火山口。等到六月最后几天，斯卡塔里斯峰的影子落在哪一个口子上，咱们就从那里下去！",
+      "en": "Axel, the mountain has several craters. In the last days of June, watch where the shadow of Scartaris falls. The crater it touches is our way down!",
+      "ja": "アクセル、この山にはカコウがいくつもある。ろくがつの末にスカルタリスほうの影がどのカコウに届くか見てごらん。そこから下りるんだよ！"
+    }
+  },
+  {
+    "id": "06-2",
+    "scenes": [
+      "c06s07",
+      "c06s08",
+      "c06s09"
+    ],
+    "spoken": {
+      "zh": "我算给他听，若是越往下越热，咱们早该熔化了。他却问我，谁敢说热度会一直往上升？我竟也想亲自去瞧瞧了。",
+      "en": "By my reckoning, if the heat kept rising, we would melt. But who could say it would keep rising, Uncle asked. I caught myself wanting to find out.",
+      "ja": "この調子で地下の温度が上がれば、僕らは溶けてしまう。どこまでも上がると誰が決めた、と叔父さんに聞かれ、僕まで確かめたくなった。"
+    }
+  },
+  {
+    "id": "07-0",
+    "scenes": [
+      "c07s01",
+      "c07s02",
+      "c07s03",
+      "c07s04"
+    ],
+    "spoken": {
+      "zh": "我沿着易北河散心，在通往阿尔托纳的路上遇见了格劳本。我把秘密全说了。我们默默走了一百步，她的手一点也没抖。",
+      "en": "I followed the Elbe to clear my head and met Grauben on the Altona road. I told her everything. We walked a hundred silent paces. Her hand never trembled.",
+      "ja": "気を静めようとエルベ川に沿って歩き、アルトナへ続く道でグラウベンに会った。秘密を打ち明けて百歩。黙って握る彼女の手は震えもしなかった。"
+    }
+  },
+  {
+    "id": "07-1",
+    "scenes": [
+      "c07s05",
+      "c07s06",
+      "c07s07",
+      "c07s08"
+    ],
+    "spoken": {
+      "zh": "五月二十六日，叔叔说等下月的班船就赶不上那道影子了。格劳本替我收拾好小皮箱。第二天清早，马车来了。",
+      "en": "On May twenty-sixth Uncle said the next scheduled sailing would be too late for the shadow. Grauben packed my little case. Early next morning the carriage arrived.",
+      "ja": "ごがつ、ニジュウロクニチ、次の定期船を待てば影に間に合わないと叔父さんが言った。グラウベンが小さな鞄を詰めてくれた。翌朝早く、馬車が来た。"
+    }
+  },
+  {
+    "id": "07-2",
+    "scenes": [
+      "c07s09",
+      "c07s10",
+      "c07s11",
+      "c07s12"
+    ],
+    "spoken": {
+      "zh": "去吧，亲爱的阿克塞尔。要是能跟你们一起走，我也愿意去呢。今天跟你道别的是你的未婚妻。等你回来，我就做你的妻子。",
+      "en": "Go, dear Axel. How gladly I would come along if I could! Today you say goodbye to your fiancée. When you come home, I’ll be your wife.",
+      "ja": "いってらっしゃい、アクセル。できるものなら私も一緒に行きたいわ。今日は婚約者として見送るけれど、帰ってきたらあなたのお嫁さんになるのよ。"
+    }
+  },
+  {
+    "id": "08-0",
+    "scenes": [
+      "c08s01",
+      "c08s02",
+      "c08s03",
+      "c08s04"
+    ],
+    "spoken": {
+      "zh": "早上七点，火车从阿尔托纳开往基尔。叔叔急了整整一天，夜里才坐上埃莱诺拉号。次晨，我们在科瑟换火车去哥本哈根。",
+      "en": "At seven we left Altona by train for Kiel. Uncle fretted all day before the Ellenora sailed that night. Next morning we took the train from Korsør to Copenhagen.",
+      "ja": "あさしちじ、アルトナから汽車でキールへ。叔父さんが一日じりじりして、夜やっと汽船エレノラ号に乗れた。翌朝コアセーでコペンハーゲン行きの汽車に乗った。"
+    }
+  },
+  {
+    "id": "08-1",
+    "scenes": [
+      "c08s05",
+      "c08s06",
+      "c08s07"
+    ],
+    "spoken": {
+      "zh": "我暗暗盼着港里一条船也没有。偏偏瓦尔基里号六月二日就要开往雷克雅未克。看叔叔握手的架势，船长的手都快保不住啦。",
+      "en": "I secretly hoped the harbor would be empty. But the Valkyrie was sailing for Reykjavík on June second. Uncle shook the captain’s hand so hard I feared for it.",
+      "ja": "みなとに船なんか一隻もなければいい。ところが六月二日にはワルキューレ号がレイキャビクへ出る。叔父さんの握手で船長の手が壊れそうだ。"
+    }
+  },
+  {
+    "id": "08-2",
+    "scenes": [
+      "c08s08",
+      "c08s09",
+      "c08s10"
+    ],
+    "spoken": {
+      "zh": "救世主教堂的楼梯走到一百五十级，风忽然扑到脸上。剩下的台阶竟盘在塔尖外头！为了治我的恐高，叔叔连着五天拉我往上爬。",
+      "en": "A hundred and fifty steps up Our Saviour’s Church, wind struck my face. The stairs spiraled outside the spire! For five days Uncle marched me up to cure my fear of heights.",
+      "ja": "きゅうせいしゅきょうかいの階段を百五十段上ると、顔に風が吹きつけた。続きは尖塔の外をぐるぐる回る階段だ！高い所に慣れろと、五日続けて登らされた。"
+    }
+  },
+  {
+    "id": "09-0",
+    "scenes": [
+      "c09s01",
+      "c09s02",
+      "c09s03",
+      "c09s04"
+    ],
+    "spoken": {
+      "zh": "六月二日，东南风吹满了船帆。驶过赫尔辛格时，我一直盯着城堡的露台，等哈姆雷特的幽灵现身。可城堡先消失在雾里了。",
+      "en": "On June second a southeast wind filled our sails. Off Helsingør I watched the castle terrace, half expecting Hamlet’s ghost. The castle itself vanished into the mist first.",
+      "ja": "ろくがつふつか、南東の風が帆を膨らませた。ヘルシンゲルの城の露台にハムレットの亡霊が出やしないかと見ていたら、先に城が霧に消えた。"
+    }
+  },
+  {
+    "id": "09-1",
+    "scenes": [
+      "c09s05",
+      "c09s06",
+      "c09s07",
+      "c09s08"
+    ],
+    "spoken": {
+      "zh": "我们从奥克尼群岛和设得兰群岛之间穿过，八日望见法罗群岛，十一日望见冰岛的波特兰角。叔叔晕得连甲板也上不来。",
+      "en": "We slipped between Orkney and Shetland, sighted the Faroes on the eighth and Iceland’s Cape Portland on the eleventh. Poor Uncle was too seasick to come on deck.",
+      "ja": "オークニー諸島とシェトランド諸島の間を抜け、八日にフェロー諸島、十一日にアイスランドのポートランド岬が見えた。叔父さんは船酔いで甲板に出られない。"
+    }
+  },
+  {
+    "id": "09-2",
+    "scenes": [
+      "c09s09",
+      "c09s10",
+      "c09s11",
+      "c09s12"
+    ],
+    "spoken": {
+      "zh": "绕过雷克雅内斯角，熬过风暴，十三日我们在雷克雅未克外下了锚。叔叔脸还白着，却一把拉我到船头，指着湾北的斯奈菲尔火山。",
+      "en": "We rounded Reykjanes, weathered a storm and anchored off Reykjavík on the thirteenth. Still pale, Uncle pulled me to the bow and pointed north across the bay at snowy Sneffels.",
+      "ja": "レイキャネス岬を回り、嵐を抜け、十三日にレイキャビク沖で錨を下ろした。青い顔の叔父さんが僕を船首へ引っ張り、湾の北のスネッフェルス火山を指した。"
+    }
+  },
+  {
+    "id": "10-0",
+    "scenes": [
+      "c10s01",
+      "c10s02",
+      "c10s03",
+      "c10s04"
+    ],
+    "spoken": {
+      "zh": "晚饭时叔叔抱怨图书馆的架子空空的。主人弗里德里克松教授告诉我们，八千册书在农夫和渔民手里传来传去，有的两年才回家。",
+      "en": "At supper Uncle complained about the empty library shelves. Our host, Professor Fridriksson, explained that eight thousand books traveled among farmers and fishermen. Some took two years to get home.",
+      "ja": "夕食の席で叔父さんが図書館の棚は空っぽだとこぼすと、家主のフリドリクソン教授は、八千冊の本は農家や漁師を巡り、二年も戻らぬ本もあると教えてくれた。"
+    }
+  },
+  {
+    "id": "10-1",
+    "scenes": [
+      "c10s05",
+      "c10s06",
+      "c10s07",
+      "c10s08"
+    ],
+    "spoken": {
+      "zh": "可萨克努塞姆的书，谁也借不到了。一五七三年，他被当成异端，著作在哥本哈根付之一炬。叔叔总算明白他为什么要用密码了。",
+      "en": "Nobody could borrow Saknussemm’s books. He was accused of heresy, and his works were burned in Copenhagen in fifteen seventy-three. Now Uncle understood why he needed a cipher.",
+      "ja": "けれどサクヌッセムの本だけは誰にも借りられない。異端とされ、千五百七十三年にコペンハーゲンで著書を焼かれたのだ。叔父さんは暗号の訳を悟った。"
+    }
+  },
+  {
+    "id": "10-2",
+    "scenes": [
+      "c10s09",
+      "c10s10",
+      "c10s11",
+      "c10s12"
+    ],
+    "spoken": {
+      "zh": "叔叔想抄近路，坐船横渡海湾。可城里连一条小艇都找不到！只好沿海岸绕过去。主人答应明天介绍一位采鸭绒的向导给我们。",
+      "en": "Uncle wanted to sail straight across the bay. There wasn’t a single boat to spare! We would follow the coast. Tomorrow our host would introduce a guide who gathered eiderdown.",
+      "ja": "おじさんは船で湾を横切りたがったが、町には小舟が一艘もない。海岸を回るしかない。明日、ケワタガモの羽毛を集める猟師が案内に来るそうだ。"
+    }
+  },
+  {
+    "id": "11-0",
+    "scenes": [
+      "c11s01",
+      "c11s02",
+      "c11s03",
+      "c11s04"
+    ],
+    "spoken": {
+      "zh": "六月十四日清早，我见到了汉斯。高高的个子，一双蓝眼睛像在做梦。叔叔说话时，连胳膊都忙个不停，他却几乎纹丝不动。",
+      "en": "On the morning of June fourteenth I met Hans. He was tall, with dreamy blue eyes. Even Uncle’s arms seemed to be talking. Hans scarcely moved.",
+      "ja": "ろくがつじゅうよっかのあさ、僕はハンスに会った。背が高く、夢を見るような青い目をしていた。腕までおしゃべりな叔父さんの前で、彼は身じろぎもしなかった。"
+    }
+  },
+  {
+    "id": "11-1",
+    "scenes": [
+      "c11s05",
+      "c11s06",
+      "c11s07"
+    ],
+    "spoken": {
+      "zh": "去山脚下的斯塔皮，叔叔原以为两天就到。谁知地图上标的是丹麦里，得走七八天！汉斯不收定金，只要每周六晚上结清工钱。",
+      "en": "Uncle allowed two days to reach Stapi at the mountain’s foot. Those were Danish miles! We needed seven or eight days. Hans refused an advance, asking for his pay every Saturday evening.",
+      "ja": "ふもとのスタピまで二日、と叔父さん。ところが地図の単位はデンマークマイルで七、八日かかる！ハンスは前金を断り、毎週土曜の晩に給金を求めた。"
+    }
+  },
+  {
+    "id": "11-2",
+    "scenes": [
+      "c11s08",
+      "c11s09",
+      "c11s10"
+    ],
+    "spoken": {
+      "zh": "我把罗盘、电灯和半年的干粮分开打包。六月十六日清晨，四匹马在窗下嘶鸣。六点整，我们跨上马背，汉斯却要徒步走完全程。",
+      "en": "I packed compasses, electric lamps and six months’ provisions separately. On June sixteenth four horses whinnied beneath my window. At six we mounted. Hans would walk the whole way.",
+      "ja": "ホウイジシンとでんとう、半年分の食料を分けて荷造りした。ろくがつじゅうろくにちの朝、窓の下で四頭の馬がいなないた。六時に僕らは馬に乗ったが、ハンスはずっと歩くという。"
+    }
+  },
+  {
+    "id": "12-0",
+    "scenes": [
+      "c12s01",
+      "c12s02",
+      "c12s03"
+    ],
+    "spoken": {
+      "zh": "汉斯在海边大步走，两匹驮马乖乖跟着。叔叔骑着矮马，长腿几乎擦着草尖。我一路憋着笑，两小时后才在古弗内斯歇脚。",
+      "en": "Hans strode along the shore, two packhorses at his heels. Uncle’s long legs nearly brushed the grass beneath his pony. I swallowed my laughter until we stopped at Gufunes two hours later.",
+      "ja": "うみべを歩くハンスの後ろに、にうまがにとう。こうまにまたがるおじさんの長い足が草をくすぐりそうだ。二時間後にグフネスで休むまで、僕は笑いをこらえた。"
+    }
+  },
+  {
+    "id": "12-1",
+    "scenes": [
+      "c12s04",
+      "c12s05",
+      "c12s06",
+      "c12s07"
+    ],
+    "spoken": {
+      "zh": "绕过科拉峡湾，我们经埃尤尔贝格和布兰塔尔，到达鲸湾南岸的绍尔伯尔。叔叔急着渡水，小马闻了闻浪花，死活不肯往前。",
+      "en": "We rounded Kollafjörd, passing Ejulberg and Brantär to reach Saurböer on the south shore of Whale Fjord. Uncle urged his pony forward. It sniffed the waves and refused.",
+      "ja": "コラ湾を回り、エユルベルグとブランタルを経て、クジラ湾南岸のサウルベールに着いた。叔父さんが急かしても、小馬は波の匂いを嗅いだきり動かない。"
+    }
+  },
+  {
+    "id": "12-2",
+    "scenes": [
+      "c12s08",
+      "c12s09",
+      "c12s10",
+      "c12s11"
+    ],
+    "spoken": {
+      "zh": "小马一屈后腿就钻了出去，留下叔叔两脚分踩在两块石头上！傍晚六点，满潮时水流一缓，我们才坐平底船过湾，赶到加尔达尔。",
+      "en": "The pony ducked out from under Uncle, leaving him standing on two rocks! At six the current slackened at high tide. We crossed by flatboat, then rode on to Gardär.",
+      "ja": "こうまが後ろ足を曲げて抜け出し、叔父さんは二つの石の上で大股開き！夕方六時、満潮で流れが緩むと、ひらぞこぶねで湾を渡り、ガルダルまで馬を進めた。"
+    }
+  },
+  {
+    "id": "13-0",
+    "scenes": [
+      "c13s01",
+      "c13s02",
+      "c13s03",
+      "c13s04"
+    ],
+    "spoken": {
+      "zh": "加尔达尔的农舍里，叔叔一连碰了好几回头。汉斯喂完马回来，挨个亲吻主人夫妇和十九个孩子。地衣汤一上桌，屋里一下子静了。",
+      "en": "Uncle kept bumping his head in the Gardär farmhouse. Back from tending the horses, Hans kissed both hosts and all nineteen children. Lichen soup arrived, and the room fell silent.",
+      "ja": "ガルダルの農家で叔父さんは何度も頭をぶつけた。馬の世話を終えたハンスは夫婦と十九人の子に順々にキスをした。地衣のスープが出ると、家中が静まった。"
+    }
+  },
+  {
+    "id": "13-1",
+    "scenes": [
+      "c13s05",
+      "c13s06",
+      "c13s07",
+      "c13s08"
+    ],
+    "spoken": {
+      "zh": "涉过阿尔法河和赫塔河，我在破屋里冻了一夜。次晚投宿克勒索尔布特。六月十九日，脚下的熔岩皱成一股股缆绳，远处双峰雪白。",
+      "en": "We forded the Alfa and Heta. I shivered all night in an abandoned hut. Next night came Krösolbt. On June nineteenth lava curled like ropes underfoot. Twin white peaks rose ahead.",
+      "ja": "アルファ川とヘタ川を渡り、空き家で一晩震えた。翌晩はクロソルブト泊まり。六月十九日、足元の溶岩は太い綱のようにうねり、遠くに白い峰が二つ見えた。"
+    }
+  },
+  {
+    "id": "13-2",
+    "scenes": [
+      "c13s09",
+      "c13s10",
+      "c13s11",
+      "c13s12"
+    ],
+    "spoken": {
+      "zh": "二十日是星期六。傍晚六点刚到布迪尔，汉斯就来领工钱。他的亲戚热情留宿，我真想多住几天。可第二天只骑了四小时，斯塔皮就到了。",
+      "en": "We reached Búðir at six on Saturday the twentieth. Hans collected his wages. His relatives made us so welcome I longed to stay. But next day a four-hour ride brought us to Stapi.",
+      "ja": "はつかのどよう、ゆうがたろくじにブージルに着くと、ハンスは給金を受け取った。親戚の家が居心地よくて離れがたかったのに、翌日は四時間も馬に乗るともうスタピだ。"
+    }
+  },
+  {
+    "id": "14-0",
+    "scenes": [
+      "c14s01",
+      "c14s02",
+      "c14s03",
+      "c14s04"
+    ],
+    "spoken": {
+      "zh": "斯塔皮的海水拍打着一排排玄武岩石柱，横卧的石柱在浪头上搭起半道拱顶。牧师家门前，有人正在钉马掌。那竟是牧师本人！",
+      "en": "At Stapi the sea beat against ranks of basalt pillars. More lay across them, vaulting over the waves. Outside the parsonage a man was shoeing a horse. The pastor himself!",
+      "ja": "スタピの海が玄武岩の柱の列を洗う。上には横倒しの柱が波を覆うようにせり出していた。牧師館の前で馬のひづめに鉄を打っていたのは、なんと牧師さんだ！"
+    }
+  },
+  {
+    "id": "14-1",
+    "scenes": [
+      "c14s05",
+      "c14s06",
+      "c14s07",
+      "c14s08"
+    ],
+    "spoken": {
+      "zh": "我担心斯奈菲尔火山会醒来。叔叔领我去看温泉上冒的白汽。他早就打听过，蒸汽并没变旺，所以他相信眼下不会喷发。",
+      "en": "What if Sneffels woke up? Uncle showed me the white steam rising from the springs. He had asked around. It was no stronger than usual, so he expected no eruption soon.",
+      "ja": "スネッフェルス火山が目を覚ましたら？叔父さんが温泉の白い湯気を見せてくれた。村で聞くと勢いはいつも通りで、当分噴火はないと信じていた。"
+    }
+  },
+  {
+    "id": "14-2",
+    "scenes": [
+      "c14s09",
+      "c14s10",
+      "c14s11"
+    ],
+    "spoken": {
+      "zh": "六月二十三日早上九点，我们带着八天的水离开斯塔皮。汉斯雇的三个脚夫只送到火山口底。再往下，就只剩我们三个了。",
+      "en": "At nine on June twenty-third we left Stapi with eight days’ water. The three porters Hans had hired would turn back at the crater floor. Beyond that, just the three of us.",
+      "ja": "ろくがつにじゅうさんにち、あさくじ、八日分の水を持ってスタピを出た。ハンスが雇った三人の荷運びは火口の底で引き返す。そこから先は僕ら三人きりだ。"
+    }
+  },
+  {
+    "id": "15-0",
+    "scenes": [
+      "c15s01",
+      "c15s02",
+      "c15s03"
+    ],
+    "spoken": {
+      "zh": "每当汉斯消失在巨石背后，就有一声尖亮的口哨给我们引路。他还不时垒起一小堆石头，好让我们回来时认得路。",
+      "en": "Whenever Hans vanished behind a boulder, a piercing whistle told us which way to go. Now and then he built a little cairn to guide us home.",
+      "ja": "ハンスの姿が大岩の陰に消えるたび、鋭い口笛が進む方角を教えてくれた。時々、帰り道の目印に小さな石の山も積んでくれた。"
+    }
+  },
+  {
+    "id": "15-1",
+    "scenes": [
+      "c15s04",
+      "c15s05",
+      "c15s06"
+    ],
+    "spoken": {
+      "zh": "山坡上的碎石直往脚底下溜，叔叔一次次伸手扶住我。雪地里露出一道天然石梯。傍晚七点，整整两千级总算爬完了。",
+      "en": "Loose stones slid beneath my boots. Again and again Uncle steadied me. A natural staircase emerged from the snow. By seven that evening we had climbed two thousand steps.",
+      "ja": "靴の下から石が滑り落ちるたび、叔父さんの腕が僕を支えた。雪の中に天然の石段が現れた。夜七時、やっと二千段を登りきった。"
+    }
+  },
+  {
+    "id": "15-2",
+    "scenes": [
+      "c15s07",
+      "c15s08",
+      "c15s09",
+      "c15s10"
+    ],
+    "spoken": {
+      "zh": "一柱沙尘卷着浮石粉扑来！汉斯赶紧领我们绕到背风面。夜里十一点登顶时，我看见午夜的太阳低低悬着，脚下的冰岛已经睡熟了。",
+      "en": "A whirlwind of sand and powdered pumice rushed at us! Hans led us around to shelter. At eleven we reached the summit. The midnight sun hung low over sleeping Iceland.",
+      "ja": "すなとかるいしの粉を巻き上げたつむじ風だ！ハンスに続いて風下の斜面に逃げた。夜十一時、いただきに立つと、眠るアイスランドの上に真夜中の太陽が低く浮かんでいた。"
+    }
+  },
+  {
+    "id": "16-0",
+    "scenes": [
+      "c16s01",
+      "c16s02",
+      "c16s03",
+      "c16s04"
+    ],
+    "spoken": {
+      "zh": "我从花岗岩床上爬起来。脚下，冰岛的河流细得像线。汉斯说，我们过夜的南峰，就是密信里的斯卡塔里斯峰。",
+      "en": "I scrambled up from my bed of granite. Iceland’s rivers were threads below me. Hans named the southern peak we had slept on. Scartaris, the very name in the message!",
+      "ja": "かこうがんの寝床から起き上がると、眼下のアイスランドの川が糸ほどに細い。ハンスによれば、ここが暗号にあったナンポウ、スカルタリスだ。"
+    }
+  },
+  {
+    "id": "16-1",
+    "scenes": [
+      "c16s05",
+      "c16s06",
+      "c16s07"
+    ],
+    "spoken": {
+      "zh": "汉斯用铁杖探过冰缝，领我们绕到火山口底。三口深井之间，叔叔指着巨石的西面。我认出了萨克努塞姆的名字。",
+      "en": "Hans probed the ice as we wound down into the crater. Between three yawning shafts, Uncle pointed to the west face of a boulder. I could read Saknussemm’s name.",
+      "ja": "ハンスが鉄の杖で氷の割れ目を探り、僕らは火口の底へ降りた。三つの穴の間で叔父さんが指す岩の西側に、サクヌッセンの名が読めた。"
+    }
+  },
+  {
+    "id": "16-2",
+    "scenes": [
+      "c16s08",
+      "c16s09",
+      "c16s10",
+      "c16s11"
+    ],
+    "spoken": {
+      "zh": "我暗暗盼着云别散。可六月二十八日，太阳出来了。正午，山峰的影子缩到最短，尖端恰好碰到中间那口井的边缘。",
+      "en": "I secretly begged the clouds to stay. On June twenty-eighth the sun broke through. At noon the shadow drew in to its shortest length and just touched the middle shaft.",
+      "ja": "僕はこっそり雲に頼んだ。どうか晴れないでくれ。だが六月二十八日の正午、いちばん短くなった峰の影が、真ん中の穴の縁にそっと触れた。"
+    }
+  },
+  {
+    "id": "17-0",
+    "scenes": [
+      "c17s01",
+      "c17s02",
+      "c17s03"
+    ],
+    "spoken": {
+      "zh": "汉斯把衣服和绳梯扎成一捆，往深井里一推。我只听见一阵呼啸渐渐远去。叔叔侧耳听了听，竟说该轮到我们了。",
+      "en": "Hans bundled up our clothes and rope ladders and tipped them over the brink. I heard a rushing sound. Uncle listened a moment and announced it was our turn.",
+      "ja": "ハンスが着替えや縄ばしごをひとまとめにして、穴へ落とした。風を切る音が遠のく。耳を澄ませていた叔父さんは、次は僕らの番だと言った。"
+    }
+  },
+  {
+    "id": "17-1",
+    "scenes": [
+      "c17s04",
+      "c17s05",
+      "c17s06",
+      "c17s07"
+    ],
+    "spoken": {
+      "zh": "汉斯在下，叔叔居中，我攥紧两股绳子跟在最后。每到一处石台，汉斯就抽回长绳，碎石跟着噼里啪啦落了一阵。",
+      "en": "Hans went first, then Uncle. I clutched both strands of rope and followed. Each time Hans pulled the rope free on a ledge, a hail of stones came with it.",
+      "ja": "先頭はハンス、次は叔父さん。僕は最後に二本の縄を握って降りた。岩棚でハンスが縄を引き抜くたび、小石があられのように降った。"
+    }
+  },
+  {
+    "id": "17-2",
+    "scenes": [
+      "c17s08",
+      "c17s09",
+      "c17s10"
+    ],
+    "spoken": {
+      "zh": "我数了十四回，足足两千八百英尺。夜里我仰卧井底，透过长长的石管望见一颗星。小熊座的那点光，竟一眨也不眨。",
+      "en": "I counted fourteen descents, twenty-eight hundred feet in all. That night I lay looking up the long stone tube at a single star in the Little Bear. It never twinkled.",
+      "ja": "じゅうよんかいおりて、合わせて二千八百フィート。夜、底に寝そべって長い石の筒を見上げると、こぐま座の星が一つ、まばたきもせずに光っていた。"
+    }
+  },
+  {
+    "id": "18-0",
+    "scenes": [
+      "c18s01",
+      "c18s02",
+      "c18s03"
+    ],
+    "spoken": {
+      "zh": "一线晨光在熔岩上跳了千百下，把我叫醒。气压计竟说我们才到海平面。头顶挂着昨天那包行李，汉斯像猫一样爬去取回。",
+      "en": "Daylight flashed from a thousand facets of lava. The barometer put us only at sea level. Hans climbed like a cat to fetch yesterday’s bundle from a ledge overhead.",
+      "ja": "ようがんに朝日がきらきら跳ねて、僕は目を覚ました。気圧計によれば、まだ海面の高さだ。ハンスが猫のように岩を登り、頭上の荷物を取ってきた。"
+    }
+  },
+  {
+    "id": "18-1",
+    "scenes": [
+      "c18s04",
+      "c18s05",
+      "c18s06",
+      "c18s07"
+    ],
+    "spoken": {
+      "zh": "我最后望了一眼冰岛的天空，跟着两盏电灯滑进斜廊。头顶的石英缀着一颗颗玻璃珠，我们一过，它们就一盏盏亮起来。",
+      "en": "I took one last look at the Icelandic sky and slid after the two electric lamps. Glassy drops clung to quartz overhead, lighting up one by one as we passed.",
+      "ja": "アイスランドの空を目に焼きつけ、二つの電灯を追って斜面を滑った。天井の石英に連なるガラスのしずくが、通るたびに一つずつ輝いた。"
+    }
+  },
+  {
+    "id": "18-2",
+    "scenes": [
+      "c18s08",
+      "c18s09",
+      "c18s10",
+      "c18s11"
+    ],
+    "spoken": {
+      "zh": "晚饭时我提醒叔叔，水只够五天了。他却叫我看温度计。按他的计算，我们已在海面下一万英尺，这里却才十五度。",
+      "en": "At supper I reminded Uncle we had water for just five days. He pointed me to the thermometer. Ten thousand feet below sea level by his reckoning, and barely fifteen degrees!",
+      "ja": "夕食のとき、水があと五日分だと言うと、叔父さんは温度計を指した。計算では海面から一万フィートも下なのに、まだ十五度だった。"
+    }
+  },
+  {
+    "id": "19-0",
+    "scenes": [
+      "c19s01",
+      "c19s02",
+      "c19s03"
+    ],
+    "spoken": {
+      "zh": "七月二日，熔岩铺成的路突然分了岔。两条窄道一样黑，连个刻痕也没有。叔叔却连眉毛也没动一下，指了指东边。",
+      "en": "On July second our lava road forked. Two narrow passages, equally dark, without so much as a scratch to guide us. Uncle pointed east without batting an eyelid.",
+      "ja": "しちがつふつか、溶岩の道が二つに分かれた。どちらも狭くて真っ暗で、目印の傷一つない。ところが叔父さんは眉一つ動かさず、東を指した。"
+    }
+  },
+  {
+    "id": "19-1",
+    "scenes": [
+      "c19s04",
+      "c19s05",
+      "c19s06",
+      "c19s07"
+    ],
+    "spoken": {
+      "zh": "第二天，我走得两腿发酸。叔叔奇怪，下坡也会累吗？我请他瞧瞧脚底。这半个钟头，我们分明一直在往上爬。",
+      "en": "Next morning my legs ached. Uncle wondered how walking downhill could possibly tire me. I asked him to look at his feet. We had been climbing for half an hour.",
+      "ja": "よくあさ、僕の脚はもうくたくただった。くだりでどうして疲れるんだとおじさんが言う。足元を見てよ。もう半時間も僕らは上っているんだ。"
+    }
+  },
+  {
+    "id": "19-2",
+    "scenes": [
+      "c19s08",
+      "c19s09",
+      "c19s10",
+      "c19s11"
+    ],
+    "spoken": {
+      "zh": "我捡起一枚完整的三叶虫化石，递到他眼前。他终于承认，也许走错了，可非得走到尽头才肯回头。我们只好省着喝水。",
+      "en": "I held a perfect trilobite fossil under his nose. He admitted he might have taken a wrong turn but insisted on reaching the end. We would have to ration our water.",
+      "ja": "ぼくが拾ったサンヨウチュウの化石を鼻先に差し出すと、おじさんも「道を間違えた、カモシレナイ」と認めた。でも行き止まりまでは進む。水を節約しなければ。"
+    }
+  },
+  {
+    "id": "20-0",
+    "scenes": [
+      "c20s01",
+      "c20s02",
+      "c20s03"
+    ],
+    "spoken": {
+      "zh": "大理石上印着古鱼的身体。我一路看着，忽然发现灯光怎么也照不亮墙了。伸手一摸，整只手都黑了。我们进了煤层。",
+      "en": "I was tracing the shapes of ancient fish in the marble when the walls stopped reflecting our light. I touched one and my hand came away black. Coal!",
+      "ja": "だいりせきに残る太古の魚の姿を目で追っているうちに、壁がランプの光を返さなくなった。触ってみると手のひらが真っ黒だ。石炭だぞ。"
+    }
+  },
+  {
+    "id": "20-1",
+    "scenes": [
+      "c20s04",
+      "c20s05",
+      "c20s06"
+    ],
+    "spoken": {
+      "zh": "我把那几滴分给我的水咽下去，整夜没合眼。天亮时走进一座煤洞，我仿佛看见远古的大蕨林，一层层倒进海底。",
+      "en": "I swallowed my few drops of water and lay awake all night. In the great coal cavern next morning, I saw in my mind whole forests of ferns sinking beneath the sea.",
+      "ja": "わずかな水を飲み干して、一晩中眠れなかった。朝、大きな石炭の洞窟に入ると、昔の巨大なシダの森が幾重にも海に沈む光景が目に浮かんだ。"
+    }
+  },
+  {
+    "id": "20-2",
+    "scenes": [
+      "c20s07",
+      "c20s08",
+      "c20s09",
+      "c20s10"
+    ],
+    "spoken": {
+      "zh": "傍晚六点，灯光撞上一堵严严实实的墙。叔叔总算知道该往哪儿走了。我望着来时的黑洞，明天可就连一滴水也没了。",
+      "en": "At six our lamps struck a solid wall. At last Uncle knew which way to go. I stared back down the black tunnel. Tomorrow we would have nothing to drink.",
+      "ja": "夕方六時、明かりの先に壁が立ちふさがった。これで進む道が決まったと叔父さんは言う。僕は来た道の闇を見た。明日には水が一滴もなくなる。"
+    }
+  },
+  {
+    "id": "21-0",
+    "scenes": [
+      "c21s01",
+      "c21s02",
+      "c21s03"
+    ],
+    "spoken": {
+      "zh": "回程头一天，水就喝光了。七月八日，我手脚并用地爬回岔路口，瘫倒在熔岩地上。叔叔托起我的头，把水壶凑到我唇边。",
+      "en": "Our water ran out the first day back. On July eighth I crawled to the fork on hands and knees. Uncle lifted my head and tipped his flask to my lips.",
+      "ja": "引き返したその日に水が尽きた。七月八日、四つんばいで分かれ道まで戻った僕の頭を、叔父さんが抱き起こし、水筒を唇に当てた。"
+    }
+  },
+  {
+    "id": "21-1",
+    "scenes": [
+      "c21s04",
+      "c21s05",
+      "c21s06"
+    ],
+    "spoken": {
+      "zh": "一口水，只有一口。我这才知道，叔叔一路上不知多少次想喝它，又放下了水壶。他早就算准，到了这里我会倒下。",
+      "en": "One sip. Just one. How many times on the way back had he wanted it himself! He had saved it for me, knowing I would collapse when we got here.",
+      "ja": "ひと口、たったひと口だ。叔父さんだって何度も飲みたかったのに、ここで僕が倒れると見越して、ずっと取っておいてくれたのだ。"
+    }
+  },
+  {
+    "id": "21-2",
+    "scenes": [
+      "c21s07",
+      "c21s08",
+      "c21s09",
+      "c21s10"
+    ],
+    "spoken": {
+      "zh": "阿克塞尔，听我说。另一条路直通下方的花岗岩，那里该有泉水。再给我一天。要是还找不到水，我发誓，咱们一起回地面。",
+      "en": "Hear me out, Axel. The other passage runs straight down to granite. There ought to be springs there. Give me one more day. No water, and I swear we’ll turn back together.",
+      "ja": "アクセル、聞いておくれ。もう一方の道はまっすぐ花崗岩の層へ下る。きっと泉がある。あと一日だ。水がなければ必ず一緒に地上へ戻ろう。"
+    }
+  },
+  {
+    "id": "22-0",
+    "scenes": [
+      "c22s01",
+      "c22s02",
+      "c22s03"
+    ],
+    "spoken": {
+      "zh": "新路上，我眼看青绿的片岩让位给片麻岩，接着是花岗岩。灯光从无数晶面弹回来，我仿佛走进了一颗空心的钻石。",
+      "en": "Green schist gave way to gneiss, then granite. Our lights came flying back from a thousand glittering facets. I seemed to be walking inside a hollow diamond.",
+      "ja": "みどりのへんがんが、へんまがんに変わり、やがてかこうがんになった。無数の結晶に明かりが跳ね返る。僕は中が空っぽのダイヤモンドを歩いているようだった。"
+    }
+  },
+  {
+    "id": "22-1",
+    "scenes": [
+      "c22s04",
+      "c22s05",
+      "c22s06"
+    ],
+    "spoken": {
+      "zh": "到了晚上八点，岩石里连一滴水也没渗出来。我再也迈不动腿，一声呼救便倒了下去。等我睁开眼，两人都已裹着毯子。",
+      "en": "By eight that evening not a drop had seeped from the rock. My legs gave way. I cried for help and fell. When I opened my eyes, both men lay wrapped in blankets.",
+      "ja": "よるはちじになっても、岩から水は一滴も染み出さない。脚が動かず、僕は助けを呼んで倒れた。目を開けると、二人とも毛布にくるまっていた。"
+    }
+  },
+  {
+    "id": "22-2",
+    "scenes": [
+      "c22s07",
+      "c22s08",
+      "c22s09",
+      "c22s10"
+    ],
+    "spoken": {
+      "zh": "半睡半醒间，我看见汉斯提灯走了。我想喊他，嗓子却发不出声。等等，他在往下走。要是想丢下我们，他该往上走才对呀。",
+      "en": "Half asleep, I saw Hans slip away with his lamp. I tried to call out. No sound came. But wait, he was going down! Surely a man deserting us would climb up?",
+      "ja": "うとうとするうち、ハンスが明かりを持って去っていく。呼びたくても声が出ない。待てよ、下っているぞ。僕らを置き去りにするなら上るはずだ。"
+    }
+  },
+  {
+    "id": "23-0",
+    "scenes": [
+      "c23s01",
+      "c23s02",
+      "c23s03"
+    ],
+    "spoken": {
+      "zh": "一小时后，脚步声回来了。汉斯只说了一个词，我竟听懂了。水！我们追着轰鸣走去，那条河却偏偏在花岗岩墙的另一边。",
+      "en": "An hour later the footsteps returned. Hans spoke one word, and somehow I understood. Water! We followed a roar until we found a river on the wrong side of a granite wall.",
+      "ja": "いちじかんご、足音が戻ってきた。ハンスが口にしたひとことが、なぜか僕にもわかった。水だ！音を追うと、川は花崗岩の壁の向こうにあった。"
+    }
+  },
+  {
+    "id": "23-1",
+    "scenes": [
+      "c23s04",
+      "c23s05",
+      "c23s06",
+      "c23s07"
+    ],
+    "spoken": {
+      "zh": "汉斯一寸寸挪着耳朵，在左壁上选了个地方。镐声响了一个多钟头。忽然一声尖啸，水柱直撞对面的墙，烫得我缩回双手。",
+      "en": "Hans moved his ear along the left wall and picked a spot. His pick rang for over an hour. A jet hissed across the passage. I snatched my scalded hands away.",
+      "ja": "ハンスは左の壁に耳を当て、少しずつずらして場所を決めた。つるはしが響くこと一時間余り。熱湯が向こうの壁まで噴き出し、僕は慌てて手を引いた。"
+    }
+  },
+  {
+    "id": "23-2",
+    "scenes": [
+      "c23s08",
+      "c23s09",
+      "c23s10",
+      "c23s11"
+    ],
+    "spoken": {
+      "zh": "水还温热，带着一股铁味。我喝了好久才舍得抬头。叔叔给它起名叫汉斯溪。既然水总往低处流，就让它走在前面给我们带路吧。",
+      "en": "The water was still warm and tasted of iron. I drank and drank. Uncle named the stream the Hansbach. Since water always runs downhill, why not let it lead us?",
+      "ja": "まだ温かくて、鉄の味がした。僕は夢中で飲んだ。叔父さんがこの流れをハンス川と名づけた。低い方へ流れる水に、道案内を頼もうじゃないか。"
+    }
+  },
+  {
+    "id": "24-0",
+    "scenes": [
+      "c24s01",
+      "c24s02",
+      "c24s03"
+    ],
+    "spoken": {
+      "zh": "早饭喝饱了水，催大家出发的竟成了我。石廊弯弯曲曲，汉斯溪在脚边轻轻唱歌。我俯下身去，用手摸了摸温暖的水面。",
+      "en": "After a good long drink at breakfast, I was the one urging us on. The Hansbach sang softly around each bend. I stooped to stroke the warm water.",
+      "ja": "朝食にたっぷり水を飲むと、今度は僕が出発をせかした。曲がりくねった岩の道で、足元のハンス川が歌う。かがんで温かな水をなでてやった。"
+    }
+  },
+  {
+    "id": "24-1",
+    "scenes": [
+      "c24s04",
+      "c24s05",
+      "c24s06",
+      "c24s07"
+    ],
+    "spoken": {
+      "zh": "岩缝绕着圈儿直往下去，脚边的小溪跌成了瀑布。我得扶着绳子歇口气。它发起脾气来活像叔叔，安静下来又像汉斯。",
+      "en": "The cleft spiralled down. Our little stream tumbled into a waterfall. I paused for breath, clinging to the rope. In a temper it resembled Uncle, and in quieter moments, Hans.",
+      "ja": "いわの裂け目は、らせんをえがいてくだり、小川は滝になった。縄にすがって、ひとやすみしながら思った。荒れたらおじさん、穏やかなときはハンスそっくりだ。"
+    }
+  },
+  {
+    "id": "24-2",
+    "scenes": [
+      "c24s08",
+      "c24s09",
+      "c24s10",
+      "c24s11"
+    ],
+    "spoken": {
+      "zh": "七月十五日，我把两脚规往地图上一放，针尖已经越过波特兰角，落在海里。我不由得抬起头。大西洋就在那层石头上面。",
+      "en": "On July fifteenth I set my dividers on the map. The point landed beyond Cape Portland, out at sea. I looked up in spite of myself. The Atlantic was overhead.",
+      "ja": "しちがつじゅうごにち、地図にディバイダーを当てると、針先はポートランド岬を越えて海に落ちた。思わず見上げた。この岩の上に大西洋が広がっているのだ。"
+    }
+  },
+  {
+    "id": "25-0",
+    "scenes": [
+      "c25s01",
+      "c25s02",
+      "c25s03",
+      "c25s04"
+    ],
+    "spoken": {
+      "zh": "星期日，我们歇脚。叔叔摊开记录，算出我们已在地下十六法里深处。我猜上头正起风浪，鲸鱼说不定在拿尾巴拍我们的天花板。",
+      "en": "On Sunday Uncle opened his notebook. Sixteen leagues down, he reckoned. I pictured a storm overhead and whales slapping their tails against the ceiling of our cavern.",
+      "ja": "日曜の休みに叔父さんが手帳を開いた。地下十六リューだという。頭上では嵐が吹き荒れ、クジラがしっぽで僕らの天井をたたいているかもしれない。"
+    }
+  },
+  {
+    "id": "25-1",
+    "scenes": [
+      "c25s05",
+      "c25s06",
+      "c25s07",
+      "c25s08"
+    ],
+    "spoken": {
+      "zh": "按我学过的算法，这一带的花岗岩早该熔化了。我偏偏坐在坚硬的石头上，拿着温度计，读出二十七点六度。叔叔笑了。",
+      "en": "According to the rule I had learned, the granite here should have melted. Yet there I sat on solid rock, reading twenty-seven point six degrees off the thermometer. Uncle smiled.",
+      "ja": "習った通りに計算すれば、ここの花崗岩はもう溶けているはずだ。ところが僕の腰の下は硬い岩。温度計は二十七・六度。叔父さんが笑った。"
+    }
+  },
+  {
+    "id": "25-2",
+    "scenes": [
+      "c25s09",
+      "c25s10",
+      "c25s11",
+      "c25s12"
+    ],
+    "spoken": {
+      "zh": "我也算了一笔账。二十天才走了地球半径的百分之一，照这速度，到地心就得花两千天。轮到叔叔不喜欢算术了。",
+      "en": "I did some sums of my own. Twenty days for one hundredth of the earth’s radius meant two thousand days to reach the centre. Suddenly Uncle had no taste for arithmetic.",
+      "ja": "僕も計算してみた。二十日かけて地球の半径の百分の一。それなら中心まで二千日かかる。とたんに叔父さんは算数が嫌いになったらしい。"
+    }
+  },
+  {
+    "id": "26-0",
+    "scenes": [
+      "c26s01",
+      "c26s02",
+      "c26s03"
+    ],
+    "spoken": {
+      "zh": "有几天，脚下的路几乎竖了起来。每到过不去的地方，汉斯总有办法。八月七日，我的头顶已经压着三十法里厚的岩石和海水。",
+      "en": "For days on end the way down was almost vertical. Wherever I saw no way through, Hans found one. By August seventh thirty leagues lay between me and the surface.",
+      "ja": "なんにちも、道はほとんど垂直に落ち込んだ。僕が立ちすくむたびにハンスが道を見つけてくれた。八月七日、地上はもう三十リューも上だった。"
+    }
+  },
+  {
+    "id": "26-1",
+    "scenes": [
+      "c26s04",
+      "c26s05",
+      "c26s06"
+    ],
+    "spoken": {
+      "zh": "那天坡很缓，我提灯走在前头，光顾着看花岗岩的层次。偶一回头，叔叔的灯不见了。我原路折返，走了一刻钟，还是没人。",
+      "en": "The slope eased that day. I led the way, studying the granite by lamplight. When I turned, Uncle’s light was gone. I walked back for fifteen minutes. Nobody.",
+      "ja": "その日は緩いくだりざかで、僕は先頭に立ってかこうがんの層に見入っていた。振り返るとおじさんのあかりがない。じゅうごふん引き返したが、誰もいなかった。"
+    }
+  },
+  {
+    "id": "26-2",
+    "scenes": [
+      "c26s07",
+      "c26s08",
+      "c26s09"
+    ],
+    "spoken": {
+      "zh": "别慌，只要沿着汉斯溪往上走，总能碰见他们。我弯下腰，想把滚烫的额头浸进水里。手掌碰到的却是又干又粗的花岗岩。",
+      "en": "Steady now. All I had to do was follow the Hansbach upstream. I bent to cool my burning forehead in the water. My palms met rough, dry granite.",
+      "ja": "落ち着け。ハンス川をさかのぼれば、きっと二人に会える。ほてった額を水にひたそうとかがんだ。手のひらに触れたのは、乾いたざらざらの岩だった。"
+    }
+  },
+  {
+    "id": "27-0",
+    "scenes": [
+      "c27s01",
+      "c27s02",
+      "c27s03",
+      "c27s04"
+    ],
+    "spoken": {
+      "zh": "我一定在岔路口走错了。脚底的石头连个鞋印也留不住。我跪下来祈祷，心里渐渐安静，才想起袋里还有三天的吃食，一壶水。",
+      "en": "I must have taken a wrong turning. The rock held no footprints. I knelt to pray. As my thoughts settled, I remembered my three days’ provisions and a full flask.",
+      "ja": "きっと分かれ道で間違えたのだ。岩には足跡一つ残らない。ひざまずいて祈ると少し心が静まり、三日分の食べ物と満タンの水筒を思い出した。"
+    }
+  },
+  {
+    "id": "27-1",
+    "scenes": [
+      "c27s05",
+      "c27s06",
+      "c27s07"
+    ],
+    "spoken": {
+      "zh": "我撑着铁头杖往上爬，想认出哪一块突出的石头。半小时后，一堵墙拦住了我。我撞上去，摔在地上，把电灯也摔坏了。",
+      "en": "I climbed with my iron-tipped staff, looking for a familiar outcrop. Half an hour later I walked straight into a wall. I fell hard, damaging my lamp.",
+      "ja": "さきに鉄を打った杖を頼りに、見覚えのある岩を探して上った。半時間後、行く手をふさぐ壁にぶつかって倒れ、電灯まで壊してしまった。"
+    }
+  },
+  {
+    "id": "27-2",
+    "scenes": [
+      "c27s08",
+      "c27s09",
+      "c27s10",
+      "c27s11"
+    ],
+    "spoken": {
+      "zh": "灯管里还剩一丝亮光。我拼命盯住它，想把它留在眼睛里。它颤了一下，灭了。我伸着双手在黑暗中乱跑，终于倒在岩壁旁。",
+      "en": "I stared at the last thread of light, willing my eyes to hold it. It trembled and went out. Arms outstretched, I ran blindly until I collapsed against the rock.",
+      "ja": "くだのなかに細い光が残っていた。目に焼きつけようと見つめた。ひと震えして、消えた。僕は両手を前に突き出して闇を走り、とうとう壁際に倒れた。"
+    }
+  },
+  {
+    "id": "28-0",
+    "scenes": [
+      "c28s01",
+      "c28s02",
+      "c28s03",
+      "c28s04"
+    ],
+    "spoken": {
+      "zh": "我醒来时，脸上湿漉漉的，都是泪。忽然远处滚过一声闷雷。我把耳朵贴着岩壁挪了几步，听见叔叔轻轻叫我的名字。",
+      "en": "I came to with my face wet from tears. A distant rumble rolled past. I moved a few steps with my ear against the wall and heard Uncle murmuring my name.",
+      "ja": "気づくと、顔が涙でぬれていた。遠くで雷のような音がした。壁に耳をつけたまま何歩か動くと、叔父さんが僕の名をつぶやくのが聞こえた。"
+    }
+  },
+  {
+    "id": "28-1",
+    "scenes": [
+      "c28s05",
+      "c28s06",
+      "c28s07"
+    ],
+    "spoken": {
+      "zh": "我请叔叔看着秒表再喊一回。他一叫阿克塞尔，我立刻应声。声音在弯曲的石廊里跑个来回，竟用了整整四十秒。",
+      "en": "I asked Uncle to time another call. The instant I heard “Axel!” I answered. Our voices took a full forty seconds to travel there and back along the winding gallery.",
+      "ja": "おじさんに時計を見ながらもう一度呼んでもらった。「アクセル！」と聞こえた瞬間に答えた。曲がりくねった回廊を声が往復するのに、四十秒もかかった。"
+    }
+  },
+  {
+    "id": "28-2",
+    "scenes": [
+      "c28s08",
+      "c28s09",
+      "c28s10"
+    ],
+    "spoken": {
+      "zh": "叔叔说，许多条路都通向他所在的大洞，叫我只管往下走。我越滑越快，脚下突然一空。身子在竖井里翻滚，头撞上了一块尖石。",
+      "en": "Uncle said the galleries led down to his cavern. I slid faster and faster. Suddenly the floor vanished. I tumbled down a shaft and struck my head on a jagged rock.",
+      "ja": "どの道も下の大空洞に通じると叔父さんが言った。僕はどんどん滑り、いきなり足元が消えた。縦穴を転げ落ち、とがった岩に頭をぶつけた。"
+    }
+  },
+  {
+    "id": "29-0",
+    "scenes": [
+      "c29s01",
+      "c29s02",
+      "c29s03"
+    ],
+    "spoken": {
+      "zh": "八月九日夜里十一点，我在厚厚的毯子里醒来。叔叔一把将我搂在胸前。汉斯走进来，看见我们手握着手，眼睛里也透出了喜色。",
+      "en": "At eleven on the night of August ninth I woke among thick blankets. Uncle pulled me to his chest. When Hans saw us holding hands, his eyes lit up.",
+      "ja": "はちがつここのかの夜、じゅういちじ、厚い毛布の中で目を覚ますと、叔父さんが僕を抱きしめた。手を握り合う僕らを見て、ハンスの目もうれしそうに輝いた。"
+    }
+  },
+  {
+    "id": "29-1",
+    "scenes": [
+      "c29s04",
+      "c29s05",
+      "c29s06",
+      "c29s07"
+    ],
+    "spoken": {
+      "zh": "第二天吃早饭时，我才知道，整片岩石陪我滑了下来。我满身是血，恰好跌进叔叔怀里。汉斯替我敷了冰岛的药膏，两人轮流守着我。",
+      "en": "Over breakfast I learned that part of the rock had slid with me. I had landed bleeding in Uncle’s arms. Hans dressed my wounds with Icelandic ointment. They took turns watching me.",
+      "ja": "朝食の席で、岩もろとも滑り落ちた僕を叔父さんが抱き止めたと聞いた。血だらけの傷にハンスが故郷の軟膏を塗り、二人で交代で看病してくれた。"
+    }
+  },
+  {
+    "id": "29-2",
+    "scenes": [
+      "c29s08",
+      "c29s09",
+      "c29s10",
+      "c29s11",
+      "c29s12"
+    ],
+    "spoken": {
+      "zh": "洞里一盏灯也没点，细沙上却有亮光。我听见风，还有拍岸的水声。叔叔叫我再歇一天，明天上船。上船？我裹起毯子就往外走。",
+      "en": "No lamp burned, yet light fell on the sand. I heard wind and breaking waves. Uncle prescribed another day’s rest before we sailed. Sailed? I wrapped myself in a blanket and hurried out.",
+      "ja": "あかりもないのに砂の上が明るい。風と波の音がする。今日は休んで明日船に乗ろうと叔父さんが言う。船だって？僕は毛布を巻いて外に飛び出した。"
+    }
+  },
+  {
+    "id": "30-0",
+    "scenes": [
+      "c30s01",
+      "c30s02",
+      "c30s03",
+      "c30s04"
+    ],
+    "spoken": {
+      "zh": "我被亮光刺得闭上眼。再睁开时，浪花正往脸上飞。眼前是一片望不到边的海，叔叔已经替它取好了名字，利登布洛克海。",
+      "en": "The brightness made me shut my eyes. When I opened them, spray struck my face. A sea stretched beyond sight, and Uncle already had a name for it. The Lidenbrock Sea!",
+      "ja": "まぶしくて目を閉じた。開いたとたん、波しぶきが顔にかかった。果てしない海だ。叔父さんはもう名前をつけていた。リーデンブロック海だ。"
+    }
+  },
+  {
+    "id": "30-1",
+    "scenes": [
+      "c30s05",
+      "c30s06",
+      "c30s07"
+    ],
+    "spoken": {
+      "zh": "天上没有太阳，只有极光似的白光在云间颤动。我挽着叔叔沿岸走，认出了汉斯溪。它一路带我来到这里，悄悄汇进了大海。",
+      "en": "No sun, only a white light trembling among the clouds like the northern lights. Walking arm in arm with Uncle, I recognised the Hansbach. My little guide slipped quietly into the sea.",
+      "ja": "太陽はなく、雲の間でオーロラのような白い光が揺れていた。叔父さんと腕を組んで歩くと、道案内のハンス川がそっと海へ注いでいた。"
+    }
+  },
+  {
+    "id": "30-2",
+    "scenes": [
+      "c30s08",
+      "c30s09",
+      "c30s10"
+    ],
+    "spoken": {
+      "zh": "岸边一片白伞，竟是三四十英尺高的蘑菇。脚下还有乳齿象的下颌骨。我向四周张望，那些曾在这里散步的巨兽，会不会还活着？",
+      "en": "The white umbrellas ashore were mushrooms thirty or forty feet tall. At my feet lay the jaw of a mastodon. I looked around. Could the giants that once walked here still be alive?",
+      "ja": "岸に並ぶ白い傘は高さ三十、四十フィートのキノコだった。足元にはマストドンの下あごの骨。僕は辺りを見回した。ここを歩いた巨獣がまだいるのか。"
+    }
+  },
+  {
+    "id": "31-0",
+    "scenes": [
+      "c31s01",
+      "c31s02",
+      "c31s03"
+    ],
+    "spoken": {
+      "zh": "清早，我痛痛快快地洗了个海水澡。等我喝完汉斯煮的咖啡再去看，浪花已爬上沙滩。月亮竟然管得着这么深的地方！",
+      "en": "I had a glorious swim before breakfast. By the time I finished the coffee Hans had made, the tide was coming in. Even down here the moon had its way!",
+      "ja": "あさ早く海に飛びこみ、思いきり泳いだ。ハンスのいれたコーヒーを飲む間に、もう潮が満ちている。月の力はここまで届くのか！"
+    }
+  },
+  {
+    "id": "31-1",
+    "scenes": [
+      "c31s04",
+      "c31s05",
+      "c31s06"
+    ],
+    "spoken": {
+      "zh": "叔叔要渡海。我正发愁上哪儿找船，海岬背后忽然传来叮叮当当的锤声。绕过去一看，汉斯在沙上搭好了半张木筏。",
+      "en": "My uncle meant to cross the sea. Where could we find a ship? A hammer rang beyond the headland. There on the sand lay a raft, already half finished by Hans.",
+      "ja": "おじさんは海を渡る気だ。船をどこで探そう。岬の向こうで金づちが鳴った。回ってみると、浜にはハンスが半分まで組んだいかだがあった。"
+    }
+  },
+  {
+    "id": "31-2",
+    "scenes": [
+      "c31s07",
+      "c31s08",
+      "c31s09",
+      "c31s10"
+    ],
+    "spoken": {
+      "zh": "那古木已经开始变成化石了。我盯着叔叔丢进海里的木头，它沉了一下，又冒了上来。第二天傍晚，整张筏子也浮起来了。",
+      "en": "The wood was turning to stone. I watched a piece my uncle tossed into the sea. Down it went, then up it bobbed. By the following evening our whole raft was afloat.",
+      "ja": "きはもう化石になりかけていた。叔父さんが海に投げた一本は、いったん沈んで、ぽかりと浮いた。翌日の夕方にはいかだも浮かんだ。"
+    }
+  },
+  {
+    "id": "32-0",
+    "scenes": [
+      "c32s01",
+      "c32s02",
+      "c32s03",
+      "c32s04"
+    ],
+    "spoken": {
+      "zh": "八月十三日早晨六点，汉斯掌舵，我解开缆绳。毯子做的帆鼓了起来。叔叔原想给小港取我的名字，我却想叫它格劳本港。",
+      "en": "At six on August thirteenth, Hans took the helm. I cast off. Our blanket sail filled. My uncle offered to name the harbour after me. I chose Port Grauben instead.",
+      "ja": "はちがつじゅうさんにち、あさろくじ。ハンスが舵を取り、僕が綱を解くと、毛布の帆が膨らんだ。港には僕の名を、と叔父さんは言ったけれど、グラウベン港にした。"
+    }
+  },
+  {
+    "id": "32-1",
+    "scenes": [
+      "c32s05",
+      "c32s06",
+      "c32s07",
+      "c32s08"
+    ],
+    "spoken": {
+      "zh": "第二天下午，钓线猛地一沉。汉斯钓上一条披着骨甲的鱼，叔叔只在泥盆纪的化石里见过它的同类。我翻过鱼头，竟找不到眼睛。",
+      "en": "Next afternoon the line jerked. Hans landed an armoured fish. My uncle knew its kind only from Devonian fossils. I turned its head this way and that. No eyes!",
+      "ja": "よくじつの午後、釣り糸がぐっと引かれた。ハンスが釣ったのは、デボン紀の化石でしか知られていない、よろいを着た魚だ。どこにも目がない。"
+    }
+  },
+  {
+    "id": "32-2",
+    "scenes": [
+      "c32s09",
+      "c32s10",
+      "c32s11"
+    ],
+    "spoken": {
+      "zh": "我捏着笔写航海日记，眼前的海却一天比一天古老，直到整个地球化成一团星云。汉斯一把抓住我，我差点走进海里去。",
+      "en": "Pen in hand, I dreamt my way backwards through the ages until the earth dissolved into a swirling nebula. Hans caught my hand just as I was stepping into the sea.",
+      "ja": "こうかいにっしを書くうちに、僕は夢の中で時をさかのぼり、地球はとうとう星雲に戻った。海へ踏み出しかけた僕の手を、ハンスがつかんだ。"
+    }
+  },
+  {
+    "id": "33-0",
+    "scenes": [
+      "c33s01",
+      "c33s02",
+      "c33s03",
+      "c33s04"
+    ],
+    "spoken": {
+      "zh": "八月十六日，叔叔放下两百英寻长的测深绳，还是够不着海底。汉斯指给我看，绳头那块沉甸甸的铁上，多了几道深深的牙印。",
+      "en": "On August sixteenth my uncle let out two hundred fathoms of line. No bottom. Hans showed me what had happened to the iron weight. Something had bitten deep into it.",
+      "ja": "はちがつじゅうろくにち、叔父さんが測り綱を二百ひろ繰り出しても、海底に届かない。ハンスが指さした鉄のおもりには、深い歯形がついていた。"
+    }
+  },
+  {
+    "id": "33-1",
+    "scenes": [
+      "c33s05",
+      "c33s06",
+      "c33s07",
+      "c33s08"
+    ],
+    "spoken": {
+      "zh": "十八日，我在睡梦中连人带筏被抛上了半空。鳄鱼、鲸鱼、海蛇，四面全是怪物！汉斯却说只有两头。我们究竟看见了什么？",
+      "en": "On the eighteenth I woke to find our raft flying through the air. A crocodile, a whale, a sea serpent! Monsters everywhere! Hans counted only two. What were we seeing?",
+      "ja": "じゅうはちにち、眠っていた僕はいかだごと宙に放り出された。ワニにクジラに大ウミヘビ！ところがハンスはたった二頭だと言う。どういうことだ？"
+    }
+  },
+  {
+    "id": "33-2",
+    "scenes": [
+      "c33s09",
+      "c33s10",
+      "c33s11",
+      "c33s12"
+    ],
+    "spoken": {
+      "zh": "原来是鱼龙和蛇颈龙在厮打。两头巨兽沉进漩涡，忽然又有一条长颈冲出水面，像鞭子一样抽打浪头，终于一动不动了。",
+      "en": "An ichthyosaur and a plesiosaur were fighting. Both vanished into a whirlpool. One long neck shot up again, whipped the sea to foam, then lay quite still.",
+      "ja": "ぎょりゅうとくびながりゅうが争っていた。二頭とも渦に消えたかと思うと、長い首がもう一度突き出し、むちのように波を打ち、やがて動かなくなった。"
+    }
+  },
+  {
+    "id": "34-0",
+    "scenes": [
+      "c34s01",
+      "c34s02",
+      "c34s03",
+      "c34s04"
+    ],
+    "spoken": {
+      "zh": "八月二十日，平静的海上响起了轰鸣。我以为前面有一道大瀑布。汉斯爬到桅顶，指向南方，一根白色水柱直冲云霄。",
+      "en": "On August twentieth a roar came across the smooth sea. I pictured a waterfall ahead. Hans climbed the mast and pointed south. A white column rose into the clouds.",
+      "ja": "はちがつはつか、穏やかな海にごうごうと音が響いた。この先に大きな滝があるのか。帆柱に登ったハンスが指さす南に、白い柱が立っていた。"
+    }
+  },
+  {
+    "id": "34-1",
+    "scenes": [
+      "c34s05",
+      "c34s06",
+      "c34s07",
+      "c34s08"
+    ],
+    "spoken": {
+      "zh": "我把那隆起的黑脊背当成一头睡熟的鲸，生怕惊醒它。汉斯却把筏子一直驶到它身边。那是一座小岛，背上喷着间歇泉！",
+      "en": "I took that great black hump for a sleeping whale. I hardly dared breathe. Hans sailed right up to its side. It was an island with a geyser on its back!",
+      "ja": "黒く盛り上がった背中は、眠っているクジラに見えた。起こさぬよう息を殺す僕をよそに、ハンスは真横へ寄せた。間欠泉の噴き出す小島だ！"
+    }
+  },
+  {
+    "id": "34-2",
+    "scenes": [
+      "c34s09",
+      "c34s10",
+      "c34s11",
+      "c34s12"
+    ],
+    "spoken": {
+      "zh": "我脚下的岩石又烫又颤，水雾里每一滴都闪着彩虹的颜色。叔叔终于用上了我的名字。航海日记里从此有了阿克塞尔岛。",
+      "en": "Hot rock shivered under my boots. Every drop of spray flashed with the colours of the rainbow. At last my uncle got his wish. I entered Axel Island in our log.",
+      "ja": "足の下で熱い岩が震え、しぶきの一粒一粒が虹色に輝いた。叔父さんはようやく僕の名を使えた。航海日誌にアクセル島と記した。"
+    }
+  },
+  {
+    "id": "35-0",
+    "scenes": [
+      "c35s01",
+      "c35s02",
+      "c35s03"
+    ],
+    "spoken": {
+      "zh": "八月二十一日，帆软软地垂下来，连海也屏住了呼吸。桅尖冒出一点微光。狂风一起，汉斯的每一根头发都闪起了电光。",
+      "en": "On August twenty-first our sail went limp. Even the sea held its breath. A tiny flame appeared on the masthead. Then the gale struck, and every hair on Hans’s head shone.",
+      "ja": "はちがつニジュウイチニチ、帆がだらりと垂れ、海さえ息をひそめた。帆柱の先に小さな火がともる。突風が吹き、ハンスの髪が一本ずつ光りだした。"
+    }
+  },
+  {
+    "id": "35-1",
+    "scenes": [
+      "c35s04",
+      "c35s05",
+      "c35s06"
+    ],
+    "spoken": {
+      "zh": "二十四日，桅杆和帆一齐飞走了。一团半蓝半白的火在筏上慢慢打转。我想缩回脚，靴底的铁钉却被牢牢吸在铁板上。",
+      "en": "On the twenty-fourth our mast and sail flew away together. A ball of blue and white fire rolled towards me. The nails in my boots clung fast to an iron plate.",
+      "ja": "にじゅうよっか、帆柱が帆ごと飛び去った。半分青く半分白い火の玉が、いかだの上を回っている。足を引こうにも、靴底のくぎが鉄板に吸いついていた。"
+    }
+  },
+  {
+    "id": "35-2",
+    "scenes": [
+      "c35s07",
+      "c35s08",
+      "c35s09"
+    ],
+    "spoken": {
+      "zh": "火球一闪，我就什么也不知道了。二十五日醒来，汉斯还在掌舵。雷声里忽然多了一种声音，是浪头撞上礁石的声音。",
+      "en": "The ball flashed and I knew no more. When I came to on the twenty-fifth, Hans was still at the helm. Beneath the thunder I heard surf breaking on rocks.",
+      "ja": "ひのたまがひらめき、僕は気を失った。二十五日、目を覚ますとハンスはまだ舵を握っていた。雷に交じって波が岩に砕ける音が聞こえた。"
+    }
+  },
+  {
+    "id": "36-0",
+    "scenes": [
+      "c36s01",
+      "c36s02",
+      "c36s03",
+      "c36s04"
+    ],
+    "spoken": {
+      "zh": "我的航海日记就断在这里。木筏撞上暗礁，我一头栽进浪里。汉斯把我拖到叔叔身边的热沙上，又转身奔回了浪涛里。",
+      "en": "There my log ends. The raft struck a reef and I pitched into the surf. Hans dragged me onto the hot sand beside my uncle, then went straight back into the breakers.",
+      "ja": "僕の航海日誌はここで途切れた。いかだが岩にぶつかり、僕は波にのまれた。ハンスは叔父さんの隣の熱い砂に僕を寝かせ、また海へ戻った。"
+    }
+  },
+  {
+    "id": "36-1",
+    "scenes": [
+      "c36s05",
+      "c36s06",
+      "c36s07"
+    ],
+    "spoken": {
+      "zh": "第二天醒来，海面平静如镜。趁我们睡着，汉斯把抢回的箱子一一排在岸边。叔叔一看见测深用的气压计，乐得开起了玩笑。",
+      "en": "By morning the sea was glass. While we slept, Hans had lined up the salvaged boxes on shore. My uncle spotted his pressure gauge and began to joke again.",
+      "ja": "あさには海が鏡のように静まっていた。眠る間にハンスが救い出した箱が浜に並んでいる。深さを測る圧力計を見つけて、叔父さんは上機嫌だ。"
+    }
+  },
+  {
+    "id": "36-2",
+    "scenes": [
+      "c36s08",
+      "c36s09",
+      "c36s10",
+      "c36s11"
+    ],
+    "spoken": {
+      "zh": "我们估摸着该在格劳本港的东南方了。偏偏罗盘指北的一端朝着沙滩。我把它拨开，它又转回来。难道风暴把我们送回了北岸？",
+      "en": "We reckoned we were southeast of Port Grauben. Yet the north end of the needle pointed inland. I shook the compass. Back it swung. Had the storm returned us to the northern shore?",
+      "ja": "グラウベン港の南東にいるはずなのに、羅針盤の北を指す針が陸を向いている。揺すってもまた戻った。嵐で北岸へ押し戻されたのか？"
+    }
+  },
+  {
+    "id": "37-0",
+    "scenes": [
+      "c37s01",
+      "c37s02",
+      "c37s03",
+      "c37s04"
+    ],
+    "spoken": {
+      "zh": "我花了足足十分钟劝叔叔别再渡海。他竟一次也没打断我。原来他一个字都没听进去。等我说完，他只喊了声，上筏子！",
+      "en": "For ten whole minutes I argued against crossing again. My uncle never interrupted. He had not heard a single word. When I finished he simply called us back to the raft.",
+      "ja": "もう海を渡るのはよそうと、僕は十分も説き続けた。叔父さんは一度も口を挟まない。何ひとつ聞いていなかったのだ。返事はいかだへ戻れの一言だった。"
+    }
+  },
+  {
+    "id": "37-1",
+    "scenes": [
+      "c37s05",
+      "c37s06",
+      "c37s07",
+      "c37s08"
+    ],
+    "spoken": {
+      "zh": "趁汉斯装行李，我们先沿着这段陌生的海岸找出路。满地贝壳渐渐让位给了碎骨。脚下咔嚓一响，我抬头望见一整片白骨平原。",
+      "en": "While Hans loaded our baggage, we searched the strange shore for a passage. Shells gave way to splinters of bone. Something crunched. Ahead lay a whole plain of bones.",
+      "ja": "ハンスが荷を積む間、僕らは見知らぬ岸を歩いて抜け道を探した。貝殻が骨のかけらに変わる。ぱきり。顔を上げると、一面の骨だった。"
+    }
+  },
+  {
+    "id": "37-2",
+    "scenes": [
+      "c37s09",
+      "c37s10",
+      "c37s11",
+      "c37s12"
+    ],
+    "spoken": {
+      "zh": "乳齿象、巨型地懒、翼龙，叔叔叫出一个又一个名字。忽然，他从骨屑里捧起一颗头骨，叫我的声音也发起抖来。那是人的头骨。",
+      "en": "Mastodon, giant ground sloth, pterodactyl. My uncle kept calling out names. Then he lifted a skull from the dust. His voice shook as he called my name. The skull was human.",
+      "ja": "マストドン、巨大なナマケモノ、翼竜。叔父さんは次々と名前を挙げた。やがて頭の骨を拾い、震える声で僕を呼んだ。人間の頭の骨だった。"
+    }
+  },
+  {
+    "id": "38-0",
+    "scenes": [
+      "c38s01",
+      "c38s02",
+      "c38s03",
+      "c38s04"
+    ],
+    "spoken": {
+      "zh": "出发前，法国一块出土的下颌骨就让学者们吵翻了天。眼下，我们才又走了二十步，竟跟一位皮肤像羊皮纸的古人打了照面。",
+      "en": "Before we left home, a jaw unearthed in France had set scholars arguing. Now, twenty paces farther on, I stood face to face with a man whose skin was like parchment.",
+      "ja": "しゅっぱつまえ、フランスで見つかったあごの骨ひとつで学者たちは大論争をしていた。今、二十歩先には、羊皮紙のような肌をした古代の人がいた。"
+    }
+  },
+  {
+    "id": "38-1",
+    "scenes": [
+      "c38s05",
+      "c38s06",
+      "c38s07",
+      "c38s08"
+    ],
+    "spoken": {
+      "zh": "诸位，请走近些。眼前这位，在我看来，跟这满地的乳齿象生活在同一个时代。至于他怎么来到这片海岸，我也很想知道！",
+      "en": "Come a little closer, gentlemen. I believe this man lived alongside the mastodons whose bones surround us. How he came to this shore, I should dearly like to know myself!",
+      "ja": "諸君、もっと近くへどうぞ。この人は、ここに骨を残したマストドンと同じ時代を生きていたと私は考えます。どうやってここへ来たかは、私も知りたい！"
+    }
+  },
+  {
+    "id": "38-2",
+    "scenes": [
+      "c38s09",
+      "c38s10",
+      "c38s11",
+      "c38s12"
+    ],
+    "spoken": {
+      "zh": "利登布洛克教授讲完了，全体听众热烈鼓掌。听众只有我一个。再往前，还有一具又一具遗骸。会不会有人至今还活在地底下？",
+      "en": "When Professor Lidenbrock finished, his entire audience applauded. That was me. We found more human remains at every step. Could there still be people living down here?",
+      "ja": "リーデンブロック教授が話し終えると、聴衆は一斉に拍手した。僕一人だ。その先にも人の骨が続く。今もこの地底で暮らす人がいるのだろうか。"
+    }
+  },
+  {
+    "id": "39-0",
+    "scenes": [
+      "c39s01",
+      "c39s02",
+      "c39s03"
+    ],
+    "spoken": {
+      "zh": "走进那片褐色的森林，我发现自己连影子也丢了。光从四面八方照来。树蕨后面，有一群活生生的乳齿象在慢慢走动。",
+      "en": "In the brown forest I lost even my shadow. Light came from every direction. Behind the great tree ferns a herd of mastodons was moving, very much alive.",
+      "ja": "かっしょくの森に入ると、僕の影まで消えていた。光があらゆる方向から射すのだ。もくせいシダの向こうを、生きたマストドンの群れがゆっくり歩いていた。"
+    }
+  },
+  {
+    "id": "39-1",
+    "scenes": [
+      "c39s04",
+      "c39s05",
+      "c39s06",
+      "c39s07"
+    ],
+    "spoken": {
+      "zh": "大树旁站着一个身高超过十二英尺的巨人，手里挥着一根粗树枝。他竟在放牧这些巨兽！我们悄悄后退，一出林子就狂奔起来。",
+      "en": "Against a great tree stood a giant over twelve feet tall, waving a heavy branch. He was tending the herd! We stole away, then ran as soon as we cleared the trees.",
+      "ja": "たいぼくに寄りかかり、太い枝を振るう、背丈が十二フィートを超す巨人。あの群れの番人だ！僕らはそっと下がり、森を出ると走りだした。"
+    }
+  },
+  {
+    "id": "39-2",
+    "scenes": [
+      "c39s08",
+      "c39s09",
+      "c39s10",
+      "c39s11"
+    ],
+    "spoken": {
+      "zh": "海滩上一件锈迹斑斑的旧物让我们停下脚步。有人比我们早到了几百年！沿岸找去，洞口的花岗岩上果然刻着萨克努塞姆的姓名首字母。",
+      "en": "A rusty object in the sand stopped us. Someone had been here centuries before us! Farther along the shore, carved in granite at a tunnel mouth, we found Saknussemm’s initials, A and S.",
+      "ja": "浜辺に落ちたさびた品に足が止まった。何百年も前に誰かが来ている！岸をたどると、洞口の花こう岩にサクヌッセンムの頭文字が刻まれていた。"
+    }
+  },
+  {
+    "id": "40-0",
+    "scenes": [
+      "c40s01",
+      "c40s02",
+      "c40s03",
+      "c40s04"
+    ],
+    "spoken": {
+      "zh": "三百年前刻下的两个字母，竟把我变成了叔叔那样的急性子。叔叔把这里命名为萨克努塞姆角。我巴不得马上钻进山洞。",
+      "en": "Two letters carved three centuries ago had made me as impatient as my uncle. While he named the place Cape Saknussemm, I could hardly wait to get inside.",
+      "ja": "さんびゃくねんまえに刻まれたふたもじで、僕はおじさんに負けないせっかちになった。おじさんがサクヌッセンム岬と名づける間も、早く奥へ入りたかった。"
+    }
+  },
+  {
+    "id": "40-1",
+    "scenes": [
+      "c40s05",
+      "c40s06",
+      "c40s07"
+    ],
+    "spoken": {
+      "zh": "我们回去找汉斯，逆着风沿岸把木筏撑到洞口。我激动得连退路都不想留，嚷着要烧掉木筏。幸亏叔叔没听我的。",
+      "en": "We fetched Hans and poled the raft along the shore against the wind. So eager was I to go on that I wanted to burn our raft. Thank goodness my uncle refused.",
+      "ja": "ハンスを迎えに戻り、向かい風の中、さおでいかだを岬まで進めた。もう引き返すもんかと、僕はいかだを焼こうとまで言った。叔父さんが止めてくれてよかった。"
+    }
+  },
+  {
+    "id": "40-2",
+    "scenes": [
+      "c40s08",
+      "c40s09",
+      "c40s10",
+      "c40s11"
+    ],
+    "spoken": {
+      "zh": "我抢在最前面，刚走六步就撞上了挡路的巨石。连条缝都没有！我认定它是后来才掉下来的。叔叔说等到明早，这一夜可真长。",
+      "en": "I led the way. Six steps in, a boulder blocked the tunnel. Not a crack anywhere! Surely it had fallen since Saknussemm passed. My uncle said to wait till morning. What a night!",
+      "ja": "先頭の僕が六歩進むと、巨岩が洞穴をふさいでいた。すき間もない。あの人が通った後で落ちたに違いない。明朝まで待とうと叔父さんが言った。長い夜だった。"
+    }
+  },
+  {
+    "id": "41-0",
+    "scenes": [
+      "c41s01",
+      "c41s02",
+      "c41s03",
+      "c41s04"
+    ],
+    "spoken": {
+      "zh": "八月二十七日。轰的一声，挡路的巨石碎了，连海底也裂开了。木筏下面突然一空，整片海拖着我们往裂口里冲。",
+      "en": "August twenty-seventh. With a roar the boulder broke apart and the seabed split open. The water dropped away beneath our raft. The whole sea dragged us into the breach.",
+      "ja": "はちがつにじゅうしちにち。ごうおんとともに、きょがんがくだけ、海底までさけた。いかだのしたがすっと抜け、海が丸ごと僕らを引きずって裂け目へ流れこんだ。"
+    }
+  },
+  {
+    "id": "41-1",
+    "scenes": [
+      "c41s05",
+      "c41s06",
+      "c41s07",
+      "c41s08"
+    ],
+    "spoken": {
+      "zh": "我们肘挨着肘，紧紧攥住彼此的手。汉斯居然点亮了提灯。我把灯光移向岩壁，凸出的石头飞快地向后拉成了一根根长线。",
+      "en": "Elbow to elbow, we gripped each other’s hands. Somehow Hans got the lantern lit. I turned it towards the wall. The rocks swept by so fast they stretched into streaks.",
+      "ja": "ひじを寄せ、互いの手を握りしめた。ハンスがどうにかランプをともした。岩壁を照らすと、突き出た岩が次々と長い線になって背後へ飛び去った。"
+    }
+  },
+  {
+    "id": "41-2",
+    "scenes": [
+      "c41s09",
+      "c41s10",
+      "c41s11",
+      "c41s12"
+    ],
+    "spoken": {
+      "zh": "我摸遍木筏的缝隙，只找到一块肉干和几块饼干。灯灭了。木筏猛然停住，一道水柱当头砸下。我喘过气来，三个人竟然都在。",
+      "en": "I searched every crack. A piece of dried meat and a few biscuits remained. The light died. Our raft stopped short under a crashing column of water. All three of us surfaced together.",
+      "ja": "いかだのすき間を探しても、干し肉ひと切れとビスケットが数枚。灯が消えた。急にいかだが止まり、水が落ちてきた。息をつくと、三人とも無事だった。"
+    }
+  },
+  {
+    "id": "42-0",
+    "scenes": [
+      "c42s01",
+      "c42s02",
+      "c42s03"
+    ],
+    "spoken": {
+      "zh": "大约晚上十点，我最先听见的竟是寂静。叔叔轻声说，我们在往上升。我伸手碰了碰井壁，粗糙的岩石擦得我手掌生疼。",
+      "en": "At about ten that night, the first thing I heard was silence. We were rising, my uncle whispered. I touched the wall of the shaft. The rock scraped my palm raw.",
+      "ja": "よるじゅうじごろ、僕の耳が最初にとらえたのは静けさだった。上がっているぞ、と叔父さんがささやいた。縦穴の壁に触れると、手のひらがすりむけた。"
+    }
+  },
+  {
+    "id": "42-1",
+    "scenes": [
+      "c42s04",
+      "c42s05",
+      "c42s06"
+    ],
+    "spoken": {
+      "zh": "叔叔把仅剩的食物分成三等份。他说，活下去得有力气，连最后一粒碎屑也别留下。清晨五点，我们吃完了最后一顿饭。",
+      "en": "My uncle divided our food into three equal shares. We would need our strength, he said. Eat every crumb. By five in the morning we had finished our last meal.",
+      "ja": "おじさんは残った食べ物を三等分した。生き延びるには力がいる、最後のひとかけまで食べよう。朝五時、僕らは最後の食事を終えた。"
+    }
+  },
+  {
+    "id": "42-2",
+    "scenes": [
+      "c42s07",
+      "c42s08",
+      "c42s09",
+      "c42s10"
+    ],
+    "spoken": {
+      "zh": "按说越往上走越凉快，可岩壁已经烫得碰不得了。我把手伸到筏子边，连水也滚烫。再看罗盘，指针像发了疯似的乱转。",
+      "en": "Surely we ought to be getting cooler as we rose. Yet the walls scorched my fingers. I reached over the side. The water scalded too. Our compass needle was spinning wildly.",
+      "ja": "上がるほど涼しくなるはずなのに、壁が熱くて触れない。いかだから手を伸ばすと、水まで煮え立つようだ。羅針盤の針が狂ったように回っていた。"
+    }
+  },
+  {
+    "id": "43-0",
+    "scenes": [
+      "c43s01",
+      "c43s02",
+      "c43s03"
+    ],
+    "spoken": {
+      "zh": "轰隆声越来越近，像有几百辆大车在石板路上飞驰。我喊地震了。叔叔摇摇头，从眼镜上方望着我，嘴角竟露出一点笑意。",
+      "en": "The rumble grew louder, like hundreds of carts racing over cobblestones. I cried out that it was an earthquake. My uncle shook his head and looked over his spectacles, almost smiling.",
+      "ja": "なんびゃくだいものニグルマが石畳を駆けるような音が近づいた。地震だと叫ぶ僕を見て、叔父さんは首を振った。眼鏡の上からのぞく目が、少し笑っていた。"
+    }
+  },
+  {
+    "id": "43-1",
+    "scenes": [
+      "c43s04",
+      "c43s05",
+      "c43s06",
+      "c43s07"
+    ],
+    "spoken": {
+      "zh": "阿克塞尔，是火山在喷发！咱们就在它的通道里。你瞧，眼下能把咱们三个送回地面去的，就只剩下这股力气了。",
+      "en": "It’s an eruption, Axel! We’re inside the chimney of a volcano. Think, my boy. This is the one force left that can carry all three of us back to daylight!",
+      "ja": "アクセル、火山の噴火だ！わしらは今、その火の通り道にいる。考えてごらん。三人そろって地上へ帰るには、もうこの力を借りるしかないんだよ。"
+    }
+  },
+  {
+    "id": "43-2",
+    "scenes": [
+      "c43s08",
+      "c43s09",
+      "c43s10",
+      "c43s11"
+    ],
+    "spoken": {
+      "zh": "早晨八点，火山喘了一口气，木筏停住，又猛地上蹿。脚下的水已换成滚动的熔岩。灰烬纷纷落下，火光里我最后看见了汉斯的脸。",
+      "en": "At eight the volcano paused for breath. Our raft stopped, then shot upwards again. Lava churned where water had been. Through falling ash I caught one last glimpse of Hans’s face in the firelight.",
+      "ja": "あさ、ハチジ、火山が息をつき、いかだは止まってまた跳ね上がった。水はいつか溶岩に変わっていた。灰の雨と炎の中で、最後にハンスの顔が見えた。"
+    }
+  },
+  {
+    "id": "44-0",
+    "scenes": [
+      "c44s01",
+      "c44s02",
+      "c44s03",
+      "c44s04"
+    ],
+    "spoken": {
+      "zh": "我睁开眼，汉斯一手搂着我的腰，一手扶着叔叔，脚边就是深渊。我还以为会看见冰岛的雪呢。两个月没见的太阳晒得皮肤发烫。",
+      "en": "I opened my eyes on a precipice. Hans held my waist with one hand and my uncle with the other. I expected Icelandic snow. My first sunshine in two months burned my skin.",
+      "ja": "目を開けると崖っぷちだ。ハンスが片手で僕の腰を抱き、片手で叔父さんを支えていた。アイスランドの雪を待っていた肌に、二か月ぶりの太陽が熱い。"
+    }
+  },
+  {
+    "id": "44-1",
+    "scenes": [
+      "c44s05",
+      "c44s06",
+      "c44s07",
+      "c44s08"
+    ],
+    "spoken": {
+      "zh": "我们在山下大口吃葡萄，把脸埋进清泉。叔叔换了四种语言打听地名，直到用意大利语问起岛名，小牧童才答道，斯特龙博利岛。",
+      "en": "We devoured grapes and plunged our faces into a spring. My uncle tried four languages. Only when he asked the island’s name in Italian did the little shepherd answer. Stromboli!",
+      "ja": "やまを下り、ブドウをほおばり、泉に顔をつけた。叔父さんが四つの言葉を試し、イタリア語で島の名を聞くと、羊飼いの少年が答えた。ストロンボリ！"
+    }
+  },
+  {
+    "id": "44-2",
+    "scenes": [
+      "c44s09",
+      "c44s10",
+      "c44s11"
+    ],
+    "spoken": {
+      "zh": "从冰岛的斯奈菲尔火山进去，竟从地中海钻了出来！到了港口，汉斯领了第十三周的工钱，轻轻捏了捏我们的手，笑了。",
+      "en": "In through Snæfellsjökull in Iceland, out in the Mediterranean! At the harbour Hans collected his thirteenth week’s wages. He gave our hands a little squeeze and smiled.",
+      "ja": "アイスランドのスナイフェル火山から入って、地中海に出たんだ！港で十三週目の給金を受け取ると、ハンスは僕らの手をそっと握り返し、笑った。"
+    }
+  },
+  {
+    "id": "45-0",
+    "scenes": [
+      "c45s01",
+      "c45s02",
+      "c45s03"
+    ],
+    "spoken": {
+      "zh": "八月三十一日，我们乘小船去墨西拿，再经马赛，九月九日傍晚回到了汉堡。格劳本笑着流下泪来，说我这回总不必再离开她了。",
+      "en": "On August thirty-first we sailed to Messina. We reached Hamburg via Marseille on September ninth. Grauben smiled through her tears. Now, she said, I need never leave her again.",
+      "ja": "はちがつさんじゅういちにち、こぶねでメッシーナへ。マルセイユを経て、くがつここのかのばん、ハンブルクに着いた。もう離れなくていいねと、グラウベンは泣きながら笑った。"
+    }
+  },
+  {
+    "id": "45-1",
+    "scenes": [
+      "c45s04",
+      "c45s05",
+      "c45s06",
+      "c45s07"
+    ],
+    "spoken": {
+      "zh": "叔叔在汉堡讲起我们的探险，只略过了罗盘的事。他再三挽留，汉斯还是想家，回冰岛去了。我一定要再见他一面。",
+      "en": "My uncle told Hamburg the whole adventure, except for the compass. He begged Hans to stay, but Hans longed for Iceland and went home. I mean to see him again.",
+      "ja": "おじさんは羅針盤のことだけを伏せて、町の人々に旅の話をした。ハンスは引き止めても、ふるさとが恋しくてアイスランドへ帰った。また必ず会いたい。"
+    }
+  },
+  {
+    "id": "45-2",
+    "scenes": [
+      "c45s08",
+      "c45s09",
+      "c45s10",
+      "c45s11",
+      "c45s12"
+    ],
+    "spoken": {
+      "zh": "半年后，我整理矿石时发现，罗盘指北的一端竟指着南方！海上那团火球把磁极颠倒了。叔叔欢喜得跳了起来。我呢，娶了格劳本。",
+      "en": "Six months later, sorting minerals, I noticed our compass pointed south for north! That ball of fire at sea had reversed its poles. My uncle leapt for joy. And I married Grauben.",
+      "ja": "はんとしご、鉱石を片づけていて気づいた。北を指す針が南を向いている！海の火の玉が磁極を逆にしたのだ。叔父さんは跳び上がり、僕はグラウベンと結婚した。"
+    }
+  }
+]

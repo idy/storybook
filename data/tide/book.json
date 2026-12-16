@@ -1,0 +1,66 @@
+{
+  "id": "tide",
+  "title": {
+    "zh": "潮汐铃",
+    "en": "The Tide Bell",
+    "ja": "潮の鈴"
+  },
+  "author": {
+    "zh": "故事剧场 · 原创",
+    "en": "A Storybook original",
+    "ja": "ストーリーブック創作"
+  },
+  "version": 1,
+  "languages": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "cover": "shore",
+  "poster": "pip",
+  "art": "art/index.json",
+  "sounds": {
+    "bell": "audio/sfx/bell.ogg"
+  },
+  "speakers": {
+    "reader": {
+      "zh": "旁白",
+      "en": "Narrator",
+      "ja": "語り"
+    }
+  },
+  "chapters": [
+    {
+      "id": "coast1",
+      "title": {
+        "zh": "礁石背后",
+        "en": "Behind the Rocks",
+        "ja": "岩の向こう"
+      },
+      "file": "chapters/coast1.json",
+      "place": {
+        "zh": "小港",
+        "en": "A fishing port",
+        "ja": "港町"
+      },
+      "bg": "shore",
+      "source": ""
+    },
+    {
+      "id": "coast2",
+      "title": {
+        "zh": "雾中的回答",
+        "en": "A Reply in the Fog",
+        "ja": "霧の中の返事"
+      },
+      "file": "chapters/coast2.json",
+      "place": {
+        "zh": "小港",
+        "en": "A fishing port",
+        "ja": "港町"
+      },
+      "bg": "harbor",
+      "source": ""
+    }
+  ]
+}

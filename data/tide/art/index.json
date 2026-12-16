@@ -1,0 +1,31 @@
+{
+  "backgrounds": {
+    "shore": "art/bg/shore.jpg",
+    "harbor": "art/bg/harbor.jpg"
+  },
+  "props": {},
+  "actors": {
+    "pip": {
+      "sheet": "art/actors/pip.png",
+      "rig": "art/actors/pip.json",
+      "scale": 1.66,
+      "flip": false,
+      "name": {
+        "zh": "小舟",
+        "en": "Pip",
+        "ja": "ピップ"
+      }
+    },
+    "duck": {
+      "sheet": "art/actors/duck.png",
+      "rig": "art/actors/duck.json",
+      "scale": 0.801,
+      "flip": false,
+      "name": {
+        "zh": "绒鸭",
+        "en": "Eider",
+        "ja": "カモ"
+      }
+    }
+  }
+}

@@ -1,0 +1,1283 @@
+{
+  "default_end": "compass",
+  "endings": [
+    {
+      "id": "compass",
+      "title": {
+        "zh": "红针指向南方",
+        "en": "The Red Needle Points South",
+        "ja": "南を指す赤い針"
+      },
+      "bg": "bell",
+      "file": ""
+    },
+    {
+      "id": "saturday",
+      "title": {
+        "zh": "第十四个星期六",
+        "en": "The Fourteenth Saturday",
+        "ja": "十四度目の土曜日"
+      },
+      "bg": "village",
+      "file": "endings/saturday.json"
+    },
+    {
+      "id": "fourth-case",
+      "title": {
+        "zh": "第四只皮箱",
+        "en": "The Fourth Suitcase",
+        "ja": "四つ目のかばん"
+      },
+      "bg": "port",
+      "file": "endings/fourth-case.json"
+    },
+    {
+      "id": "soup",
+      "title": {
+        "zh": "一点半，照常开饭",
+        "en": "Lunch at Half Past One",
+        "ja": "一時半にお昼ご飯"
+      },
+      "bg": "galley",
+      "file": "endings/soup.json"
+    },
+    {
+      "id": "library",
+      "title": {
+        "zh": "第八千零一本书",
+        "en": "Book Number Eight Thousand and One",
+        "ja": "八千一冊目の本"
+      },
+      "bg": "lodge",
+      "file": "endings/library.json"
+    },
+    {
+      "id": "last-sip",
+      "title": {
+        "zh": "说好只再走一天",
+        "en": "Just One More Day",
+        "ja": "もう一日だけの約束"
+      },
+      "bg": "fork",
+      "file": "endings/last-sip.json"
+    },
+    {
+      "id": "whistle",
+      "title": {
+        "zh": "第四十一秒",
+        "en": "The Forty-First Second",
+        "ja": "四十一秒目"
+      },
+      "bg": "shaft",
+      "file": "endings/whistle.json"
+    },
+    {
+      "id": "chart",
+      "title": {
+        "zh": "海上没有北方",
+        "en": "A Sea Without North",
+        "ja": "北のない海"
+      },
+      "bg": "storm",
+      "file": "endings/chart.json"
+    },
+    {
+      "id": "blank-map",
+      "title": {
+        "zh": "没有坐标的森林",
+        "en": "An Unmarked Forest",
+        "ja": "地図にない森"
+      },
+      "bg": "forest",
+      "file": "endings/blank-map.json"
+    },
+    {
+      "id": "logbook",
+      "title": {
+        "zh": "明天的航海日记",
+        "en": "Tomorrow’s Log",
+        "ja": "明日の航海日誌"
+      },
+      "bg": "ocean",
+      "file": "endings/logbook.json"
+    },
+    {
+      "id": "library-below",
+      "title": {
+        "zh": "石壁背面的城",
+        "en": "The City Behind the Stone",
+        "ja": "石壁の向こうの町"
+      },
+      "bg": "bones",
+      "file": "endings/library-below.json"
+    },
+    {
+      "id": "centre",
+      "title": {
+        "zh": "地心的一分钟",
+        "en": "A Minute at the Centre",
+        "ja": "地球の中心で一分間"
+      },
+      "bg": "crystal",
+      "file": "endings/centre.json"
+    }
+  ],
+  "choices": [
+    {
+      "after": "c03s10",
+      "prop": "cipher",
+      "prompt": {
+        "zh": "叔叔只顾破译。那句写给格劳本的话呢？",
+        "en": "Uncle is still puzzling. What about my secret message?",
+        "ja": "叔父さんは暗号に夢中。グラウベンへの一文は？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "记牢这句暗号",
+            "en": "Memorise our cipher",
+            "ja": "暗号を覚える"
+          },
+          "requires": [],
+          "set": [
+            "love_code"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "揉成一团",
+            "en": "Crumple the scrap",
+            "ja": "紙を丸める"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c04s11",
+      "prop": "letter",
+      "prompt": {
+        "zh": "门外传来脚步声。手里的纸怎么办？",
+        "en": "Footsteps at the door. Where shall I put the papers?",
+        "ja": "戸の外に足音。手にした紙をどうする？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "另存一份倒读抄本",
+            "en": "Keep a reversed copy",
+            "ja": "逆読みの控えを作る"
+          },
+          "requires": [],
+          "set": [
+            "reverse_copy"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "羊皮纸夹回书中，只留抄纸",
+            "en": "Hide the parchment in the book",
+            "ja": "羊皮紙を本に戻し、写しだけ残す"
+          },
+          "requires": [],
+          "set": [
+            "hidden_leaf"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "把两张纸放回桌上",
+            "en": "Put both on the desk",
+            "ja": "机に二枚とも戻す"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c05s05",
+      "prop": "letter",
+      "prompt": {
+        "zh": "钥匙还在叔叔口袋里。我先开口说什么？",
+        "en": "Uncle has the key. What shall I say first?",
+        "ja": "鍵は叔父さんのポケット。何から話そう？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "先开门吃饭，饭后也保密",
+            "en": "Lunch first. Keep the secret.",
+            "ja": "先に食事。食後も秘密にする"
+          },
+          "requires": [
+            "hidden_leaf"
+          ],
+          "set": [],
+          "end": "soup",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "告诉他读法",
+            "en": "Tell him how to read it",
+            "ja": "読み方を教える"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c07s10",
+      "prop": "map",
+      "prompt": {
+        "zh": "格劳本也想去。我们约好什么？",
+        "en": "Grauben wants to come too. What shall I promise?",
+        "ja": "グラウベンも行きたがっている。何を約束する？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "把原始记录都带给她",
+            "en": "Bring her every field note",
+            "ja": "記録を全部持ち帰る"
+          },
+          "requires": [],
+          "set": [
+            "shared_notes"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "回家讲最好听的故事",
+            "en": "Tell her the best stories",
+            "ja": "帰ったら話して聞かせる"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c10s08",
+      "prop": "scroll",
+      "prompt": {
+        "zh": "这枚旧借书印旁，留着一页空白。",
+        "en": "A blank leaf beside the old library stamp.",
+        "ja": "古い貸出印の横に、白いページがある。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "留下装订译本，错过山影",
+            "en": "Stay to bind a book for everyone",
+            "ja": "山影を諦め、皆の本を作る"
+          },
+          "requires": [
+            "reverse_copy"
+          ],
+          "set": [],
+          "end": "library",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "临摹借书印，按时出发",
+            "en": "Copy the stamp and set out",
+            "ja": "貸出印を写して出発"
+          },
+          "requires": [
+            "reverse_copy"
+          ],
+          "set": [
+            "library_stamp"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "合上书，商量明早的路",
+            "en": "Plan the journey instead",
+            "ja": "本を閉じて明日の相談"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c11s07",
+      "prop": "watch",
+      "prompt": {
+        "zh": "汉斯只要每周六结账。谁来记日子？",
+        "en": "Hans asks for his pay each Saturday. Who will keep track?",
+        "ja": "給料は毎週土曜。日取りは誰が覚えておく？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "我答应周六亲手交给他",
+            "en": "Promise to pay him myself",
+            "ja": "毎週土曜に僕が渡すと約束"
+          },
+          "requires": [],
+          "set": [
+            "pay_saturday"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "请叔叔安排",
+            "en": "Let Uncle arrange it",
+            "ja": "叔父さんに任せる"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c13s03",
+      "prop": "scroll",
+      "prompt": {
+        "zh": "十九个孩子围着汉斯。纸上画谁？",
+        "en": "Nineteen children crowd around Hans. Who goes in my sketch?",
+        "ja": "子供たちがハンスを囲む。絵に描くのは？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "给孩子们画汉斯",
+            "en": "Draw Hans for the children",
+            "ja": "子供たちにハンスの絵を描く"
+          },
+          "requires": [
+            "pay_saturday"
+          ],
+          "set": [
+            "hans_portrait"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "画总碰头的叔叔",
+            "en": "Sketch Uncle bumping his head",
+            "ja": "頭をぶつける叔父さん"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c14s10",
+      "prop": "watch",
+      "prompt": {
+        "zh": "脚夫只走到井口。分别前还有件事。",
+        "en": "The porters stop at the shafts. One last request?",
+        "ja": "荷運びは縦穴まで。別れ際にひと頼み。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "约定接应日期，请他们带水",
+            "en": "Set a date to meet with water",
+            "ja": "水を持って迎えに来る日を決める"
+          },
+          "requires": [],
+          "set": [
+            "relief_date"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "请他们下山报平安",
+            "en": "Send word to the village",
+            "ja": "村に無事を知らせてもらう"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c15s02",
+      "prop": "",
+      "prompt": {
+        "zh": "汉斯吹了三短一长。风把声音送了过来。",
+        "en": "Three short whistles and one long. The wind carries them to me.",
+        "ja": "短く三つ、長く一つ。ハンスの口笛が風に乗る。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "跟着吹，学会这个信号",
+            "en": "Whistle it back and learn it",
+            "ja": "まねして合図を覚える"
+          },
+          "requires": [],
+          "set": [
+            "whistle"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "循着声音往上走",
+            "en": "Climb towards the sound",
+            "ja": "音の方へ登る"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c18s08",
+      "prop": "flask",
+      "prompt": {
+        "zh": "水只够五天。日记里添一行吗？",
+        "en": "Five days of water. What goes in my diary?",
+        "ja": "水はあと五日分。日誌に何を書こう？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "记下余量和接应的日子",
+            "en": "Note supplies and the meeting date",
+            "ja": "残りの水と迎えの日を書く"
+          },
+          "requires": [
+            "relief_date"
+          ],
+          "set": [
+            "water_count"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "只画眼前的晶洞",
+            "en": "Draw the crystals",
+            "ja": "水晶の洞窟を描く"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c19s02",
+      "prop": "fossil",
+      "prompt": {
+        "zh": "灯下有块奇怪的石头。你想怎么走？",
+        "en": "Something glints at my feet. Which way?",
+        "ja": "足元に光る石。どちらへ進む？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "先看脚下",
+            "en": "Look down first",
+            "ja": "足元を見る"
+          },
+          "requires": [],
+          "set": [
+            "saw_fossil"
+          ],
+          "end": "",
+          "to": "c19s08"
+        },
+        {
+          "label": {
+            "zh": "跟教授向东",
+            "en": "Follow Uncle east",
+            "ja": "叔父さんと東へ"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c19s08",
+      "prop": "fossil",
+      "prompt": {
+        "zh": "化石就在眼前。要坚持现在回头吗？",
+        "en": "The fossil is in plain sight. Shall I insist we turn back?",
+        "ja": "化石が目の前にある。今すぐ引き返そうか？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "指出化石作证，立即换路",
+            "en": "Use the fossil to change course",
+            "ja": "化石を証拠に道を変える"
+          },
+          "requires": [
+            "saw_fossil"
+          ],
+          "set": [
+            "hasFossil"
+          ],
+          "end": "",
+          "to": "c20s08"
+        },
+        {
+          "label": {
+            "zh": "听听叔叔的打算",
+            "en": "Hear Uncle out",
+            "ja": "叔父さんの考えを聞く"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c21s10",
+      "prop": "watch",
+      "prompt": {
+        "zh": "叔叔把手放在空水壶上。我的答复呢？",
+        "en": "Uncle rests his hand on the empty flask. My answer?",
+        "ja": "叔父さんの手は空の水筒に。僕の返事は？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "在日志上写下期限",
+            "en": "Put the deadline in writing",
+            "ja": "期限を日誌に書き込む"
+          },
+          "requires": [
+            "relief_date",
+            "water_count"
+          ],
+          "set": [
+            "one_day"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "给他一天，不再提期限",
+            "en": "Give him the day without a deadline",
+            "ja": "期限の話はせずに待つ"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c22s04",
+      "prop": "flask",
+      "prompt": {
+        "zh": "最后一天过去了。明早脚夫就在井口等。",
+        "en": "Our day is up. The porters will be waiting by morning.",
+        "ja": "約束の一日が過ぎた。朝には迎えが来る。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "按约定回井口",
+            "en": "Keep our word and turn back",
+            "ja": "約束どおり縦穴へ戻る"
+          },
+          "requires": [
+            "relief_date",
+            "water_count",
+            "one_day"
+          ],
+          "set": [],
+          "end": "last-sip",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "再往深处找一找",
+            "en": "Look a little farther",
+            "ja": "もう少し奥を探す"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c25s11",
+      "prop": "thermal",
+      "prompt": {
+        "zh": "两千天！叔叔盯着我的算式。",
+        "en": "Two thousand days! Uncle stares at my sums.",
+        "ja": "二千日！叔父さんが計算をにらんでいる。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "把步程和深度记下来",
+            "en": "Save my distance calculation",
+            "ja": "歩いた距離と深さを記録"
+          },
+          "requires": [],
+          "set": [
+            "distance"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "翻过这一页",
+            "en": "Turn the page",
+            "ja": "ページをめくる"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c28s07",
+      "prop": "watch",
+      "prompt": {
+        "zh": "四十秒，声音走了一个来回。还等吗？",
+        "en": "Forty seconds for the echo. Wait a moment longer?",
+        "ja": "声の往復に四十秒。もう少し待つ？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "多等一拍，吹三短一长",
+            "en": "Wait a beat and whistle back",
+            "ja": "一拍待ち、短く三つ長く一つ吹く"
+          },
+          "requires": [
+            "whistle"
+          ],
+          "set": [
+            "signal_sent"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "记下回声时间，同步秒表",
+            "en": "Log the echo and set my watch",
+            "ja": "反響の時間を記録して時計を合わせる"
+          },
+          "requires": [
+            "distance"
+          ],
+          "set": [
+            "echo_time"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "听叔叔指路",
+            "en": "Listen to Uncle",
+            "ja": "叔父さんの指示を聞く"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c28s08",
+      "prop": "",
+      "prompt": {
+        "zh": "侧廊传来了同样的口哨，夹着风声。",
+        "en": "My whistle comes back from a windy side passage.",
+        "ja": "風の通る横穴から同じ口笛が返った。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "循口哨追进侧廊",
+            "en": "Follow the whistle",
+            "ja": "口笛を追って横穴へ"
+          },
+          "requires": [
+            "whistle",
+            "signal_sent"
+          ],
+          "set": [],
+          "end": "whistle",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "仍沿石廊往下",
+            "en": "Keep going down",
+            "ja": "このまま下る"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c32s02",
+      "prop": "compass",
+      "prompt": {
+        "zh": "帆已鼓起。趁风稳，先记什么？",
+        "en": "The sail fills. What shall I record while the wind holds?",
+        "ja": "帆が膨らんだ。風が穏やかなうちに何を記す？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "标出离港航向",
+            "en": "Plot our course out of port",
+            "ja": "出港時の方角を記す"
+          },
+          "requires": [],
+          "set": [
+            "course"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "记下出发时间",
+            "en": "Note the time",
+            "ja": "出発時刻だけ書く"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c32s04",
+      "prop": "map",
+      "prompt": {
+        "zh": "我想让格劳本也认得这座港口。",
+        "en": "I want Grauben to know her harbour.",
+        "ja": "グラウベンにもこの港を見せたい。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "画下海岸线和潮痕",
+            "en": "Draw the shore and tide marks",
+            "ja": "海岸線と潮の跡を描く"
+          },
+          "requires": [
+            "shared_notes"
+          ],
+          "set": [
+            "tide_chart"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "只把名字写上去",
+            "en": "Just mark its name",
+            "ja": "名前だけ書く"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c32s11",
+      "prop": "cipher",
+      "prompt": {
+        "zh": "汉斯拉住我时，日记翻到了扉页。",
+        "en": "As Hans pulls me back, my log falls open at the flyleaf.",
+        "ja": "ハンスに引き戻され、日誌の扉が開いた。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "写下格劳本的暗号",
+            "en": "Write our secret cipher",
+            "ja": "グラウベンへの暗号を書く"
+          },
+          "requires": [
+            "love_code"
+          ],
+          "set": [
+            "signed_log"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "把日记收好",
+            "en": "Put it away",
+            "ja": "日誌をしまう"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c34s12",
+      "prop": "letter",
+      "prompt": {
+        "zh": "浪里漂来一本日记。扉页是我的暗号，末页是明天的风暴。",
+        "en": "A log washes ashore. My cipher in front. Tomorrow’s storm at the back.",
+        "ja": "流れ着いた日誌。扉には僕の暗号、最後の頁には明日の嵐。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "听从警告，立刻靠岸",
+            "en": "Trust the warning. Go ashore.",
+            "ja": "警告に従って岸へ"
+          },
+          "requires": [
+            "love_code",
+            "signed_log"
+          ],
+          "set": [],
+          "end": "logbook",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "仍然扬帆出发",
+            "en": "Sail on",
+            "ja": "予定どおり出航"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c35s05",
+      "prop": "watch",
+      "prompt": {
+        "zh": "火球在木筏上打转。我的手碰到了表。",
+        "en": "As the fireball circles, my fingers touch my watch.",
+        "ja": "火の玉が回る。指先に時計が触れた。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "记下这次闪光的时刻",
+            "en": "Note the time of the flash",
+            "ja": "光った時刻を書き留める"
+          },
+          "requires": [
+            "course"
+          ],
+          "set": [
+            "flash_time"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "抓紧筏子",
+            "en": "Hold on to the raft",
+            "ja": "いかだにつかまる"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c36s10",
+      "prop": "compass",
+      "prompt": {
+        "zh": "指针又弹了回来。我把日志摊在沙上。",
+        "en": "The needle swings back. I open my log on the sand.",
+        "ja": "針がまた戻る。砂の上で日誌を開いた。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "对照雷暴前后的航向",
+            "en": "Compare both headings",
+            "ja": "嵐の前後の方角を比べる"
+          },
+          "requires": [
+            "course",
+            "flash_time"
+          ],
+          "set": [
+            "reversed"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "先听叔叔的判断",
+            "en": "Ask Uncle first",
+            "ja": "まず叔父さんに聞く"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c37s04",
+      "prop": "map",
+      "prompt": {
+        "zh": "两条航线正好相反。要把图摊给叔叔看吗？",
+        "en": "The headings are opposites. Show Uncle the charts?",
+        "ja": "方角は正反対だ。叔父さんに地図を見せる？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "说服叔叔重测海峡",
+            "en": "Persuade him to chart the strait",
+            "ja": "海峡を測り直すよう説得"
+          },
+          "requires": [
+            "course",
+            "flash_time",
+            "reversed"
+          ],
+          "set": [],
+          "end": "chart",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "先沿岸找出路",
+            "en": "Explore the shore",
+            "ja": "海岸を調べる"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c38s11",
+      "prop": "skull",
+      "prompt": {
+        "zh": "这里的发现该怎样留给后来的人？",
+        "en": "How shall we record what we found?",
+        "ja": "この発見をどうやって残そう？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "只画下遗骸，原物不动",
+            "en": "Sketch the remains and leave them",
+            "ja": "絵だけ描き、遺骨はそのままに"
+          },
+          "requires": [],
+          "set": [
+            "no_samples"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "请教授记录位置",
+            "en": "Ask Uncle to record the site",
+            "ja": "場所を記録してもらう"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c39s06",
+      "prop": "",
+      "prompt": {
+        "zh": "牧人的树枝落了下来。我们离树林只有几步。",
+        "en": "The herdsman lowers his branch. The forest is just ahead.",
+        "ja": "牧人が枝を下ろした。森まであと数歩。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "收起采集袋，留在林边看",
+            "en": "Put my bag away and watch",
+            "ja": "採集袋をしまい森の端で見守る"
+          },
+          "requires": [
+            "no_samples"
+          ],
+          "set": [
+            "saw_herder"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "悄悄后退",
+            "en": "Back away",
+            "ja": "そっと引き下がる"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c39s11",
+      "prop": "letter",
+      "prompt": {
+        "zh": "这两个字母，怎么像极了图书馆的那枚印？",
+        "en": "Why do these initials look like that library stamp?",
+        "ja": "この頭文字、図書館の印にそっくりだ。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "把洞口的刻痕拓下来",
+            "en": "Take a rubbing",
+            "ja": "拓本を取る"
+          },
+          "requires": [
+            "reverse_copy",
+            "library_stamp"
+          ],
+          "set": [
+            "rubbing"
+          ],
+          "end": "",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "直接去找汉斯",
+            "en": "Fetch Hans",
+            "ja": "ハンスを呼びに行く"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c40s09",
+      "prop": "",
+      "prompt": {
+        "zh": "巨石挡路。手边还剩哪些线索？",
+        "en": "Solid stone. Which clue shall I try?",
+        "ja": "行く手をふさぐ岩。どの手がかりを試そう？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "翻转拓片，对齐借书印",
+            "en": "Reverse the rubbing and match the stamp",
+            "ja": "拓本を裏返して貸出印と合わせる"
+          },
+          "requires": [
+            "reverse_copy",
+            "library_stamp",
+            "rubbing"
+          ],
+          "set": [],
+          "end": "library-below",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "重测回声，走石壁下的捷径",
+            "en": "Time the echo and take the shortcut",
+            "ja": "反響を測り直して岩の下の近道へ"
+          },
+          "requires": [
+            "distance",
+            "echo_time"
+          ],
+          "set": [],
+          "end": "centre",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "等到天亮再想办法",
+            "en": "Wait for daylight",
+            "ja": "夜明けを待つ"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c44s11",
+      "prop": "",
+      "prompt": {
+        "zh": "第十三周的工钱结清了。汉斯却还没松开我的手。",
+        "en": "Thirteen weeks paid. Hans is still holding my hand.",
+        "ja": "十三週分の給金を受け取っても、ハンスは僕の手を離さない。"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "推迟欢迎会，一起回冰岛",
+            "en": "Postpone the banquet. Go with Hans.",
+            "ja": "歓迎会を延ばして一緒にアイスランドへ"
+          },
+          "requires": [
+            "pay_saturday",
+            "hans_portrait"
+          ],
+          "set": [],
+          "end": "saturday",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "道别，明早回汉堡",
+            "en": "Say goodbye and return to Hamburg",
+            "ja": "別れを告げてハンブルクへ"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "after": "c45s03",
+      "prop": "",
+      "prompt": {
+        "zh": "讲演就在明天。最后一页由谁来写？",
+        "en": "The lecture is tomorrow. Who writes our last page?",
+        "ja": "明日は講演だ。最後の一頁は誰が書く？"
+      },
+      "options": [
+        {
+          "label": {
+            "zh": "把日志交给格劳本，请她领航",
+            "en": "Give Grauben the log. Let her lead.",
+            "ja": "日誌をグラウベンに渡し、次を託す"
+          },
+          "requires": [
+            "shared_notes",
+            "tide_chart"
+          ],
+          "set": [],
+          "end": "fourth-case",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "隐去森林入口，守住秘密",
+            "en": "Keep the forest off the map",
+            "ja": "森の入口を地図から消す"
+          },
+          "requires": [
+            "no_samples",
+            "saw_herder"
+          ],
+          "set": [],
+          "end": "blank-map",
+          "to": ""
+        },
+        {
+          "label": {
+            "zh": "听叔叔讲完探险",
+            "en": "Hear Uncle tell our story",
+            "ja": "叔父さんの講演を聞く"
+          },
+          "requires": [],
+          "set": [],
+          "end": "",
+          "to": ""
+        }
+      ]
+    }
+  ]
+}

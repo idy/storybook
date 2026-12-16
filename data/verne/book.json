@@ -1,0 +1,776 @@
+{
+  "version": 1,
+  "id": "verne",
+  "title": {
+    "zh": "地心游记",
+    "en": "Journey to the Centre of the Earth",
+    "ja": "地底旅行"
+  },
+  "author": {
+    "zh": "儒勒·凡尔纳 著 · 改写节本",
+    "en": "Adapted from Jules Verne",
+    "ja": "ジュール・ヴェルヌ原作・再話"
+  },
+  "languages": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "cover": "bell",
+  "poster": "axel",
+  "chapters": [
+    {
+      "id": "c01",
+      "title": {
+        "zh": "一点半的钟声",
+        "en": "The Half-Hour Bell",
+        "ja": "一時半の鐘"
+      },
+      "place": {
+        "zh": "汉堡 · 国王街十九号",
+        "en": "19 Königstrasse, Hamburg",
+        "ja": "ハンブルク・ケーニヒ通り十九番地"
+      },
+      "file": "chapters/c01.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_1",
+      "bg": "bell"
+    },
+    {
+      "id": "c02",
+      "title": {
+        "zh": "书页里藏了什么",
+        "en": "Between the Leaves",
+        "ja": "ページのすきま"
+      },
+      "place": {
+        "zh": "汉堡 · 教授的书房",
+        "en": "The study, Hamburg",
+        "ja": "ハンブルク・教授の書斎"
+      },
+      "file": "chapters/c02.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_2",
+      "bg": "gem"
+    },
+    {
+      "id": "c03",
+      "title": {
+        "zh": "一百三十二个字母",
+        "en": "A Hundred and Thirty-Two Letters",
+        "ja": "百三十二の文字"
+      },
+      "place": {
+        "zh": "汉堡 · 书房",
+        "en": "The study, Hamburg",
+        "ja": "ハンブルク・書斎"
+      },
+      "file": "chapters/c03.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_3",
+      "bg": "gem"
+    },
+    {
+      "id": "c04",
+      "title": {
+        "zh": "扇出来的秘密",
+        "en": "The Other Side of the Paper",
+        "ja": "紙の裏から"
+      },
+      "place": {
+        "zh": "汉堡 · 壁炉旁",
+        "en": "By the fire, Hamburg",
+        "ja": "ハンブルク・暖炉のそば"
+      },
+      "file": "chapters/c04.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_4",
+      "bg": "fire"
+    },
+    {
+      "id": "c05",
+      "title": {
+        "zh": "还有你的箱子",
+        "en": "And Yours, Too",
+        "ja": "君のかばんもだ"
+      },
+      "place": {
+        "zh": "汉堡 · 国王街",
+        "en": "Königstrasse, Hamburg",
+        "ja": "ハンブルク・ケーニヒ通り"
+      },
+      "file": "chapters/c05.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_5",
+      "bg": "fire"
+    },
+    {
+      "id": "c06",
+      "title": {
+        "zh": "六月的影子",
+        "en": "A Shadow in June",
+        "ja": "六月の影"
+      },
+      "place": {
+        "zh": "汉堡",
+        "en": "Hamburg",
+        "ja": "ハンブルク"
+      },
+      "file": "chapters/c06.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_6",
+      "bg": "gem"
+    },
+    {
+      "id": "c07",
+      "title": {
+        "zh": "格劳本的约定",
+        "en": "Grauben’s Promise",
+        "ja": "グラウベンの約束"
+      },
+      "place": {
+        "zh": "汉堡",
+        "en": "Hamburg",
+        "ja": "ハンブルク"
+      },
+      "file": "chapters/c07.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_7",
+      "bg": "river"
+    },
+    {
+      "id": "c08",
+      "title": {
+        "zh": "绕着塔尖的楼梯",
+        "en": "Stairs Around a Spire",
+        "ja": "尖塔をめぐる階段"
+      },
+      "place": {
+        "zh": "哥本哈根",
+        "en": "Copenhagen",
+        "ja": "コペンハーゲン"
+      },
+      "file": "chapters/c08.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_8",
+      "bg": "canal"
+    },
+    {
+      "id": "c09",
+      "title": {
+        "zh": "海湾那头的雪峰",
+        "en": "Snow Across the Bay",
+        "ja": "湾の向こうの雪の峰"
+      },
+      "place": {
+        "zh": "法克萨湾",
+        "en": "Faxa Bay",
+        "ja": "ファクサ湾"
+      },
+      "file": "chapters/c09.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_9",
+      "bg": "ship"
+    },
+    {
+      "id": "c10",
+      "title": {
+        "zh": "书都去哪里了",
+        "en": "Where Are All the Books?",
+        "ja": "本はどこへ行ったのか"
+      },
+      "place": {
+        "zh": "雷克雅未克",
+        "en": "Reykjavík",
+        "ja": "レイキャビク"
+      },
+      "file": "chapters/c10.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_10",
+      "bg": "lodge"
+    },
+    {
+      "id": "c11",
+      "title": {
+        "zh": "不收定金的向导",
+        "en": "The Guide Who Refused an Advance",
+        "ja": "前金を断った案内人"
+      },
+      "place": {
+        "zh": "雷克雅未克",
+        "en": "Reykjavík",
+        "ja": "レイキャビク"
+      },
+      "file": "chapters/c11.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_11",
+      "bg": "lodge"
+    },
+    {
+      "id": "c12",
+      "title": {
+        "zh": "比教授聪明的小马",
+        "en": "A Pony Knows Better",
+        "ja": "賢い小馬"
+      },
+      "place": {
+        "zh": "鲸湾",
+        "en": "Whale Fjord",
+        "ja": "クジラ湾"
+      },
+      "file": "chapters/c12.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_12",
+      "bg": "village"
+    },
+    {
+      "id": "c13",
+      "title": {
+        "zh": "十九个孩子的吻",
+        "en": "Nineteen Kisses",
+        "ja": "十九人の子どもたち"
+      },
+      "place": {
+        "zh": "布迪尔至斯塔皮",
+        "en": "Búðir to Stapi",
+        "ja": "ブージルからスタピへ"
+      },
+      "file": "chapters/c13.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_13",
+      "bg": "lodge"
+    },
+    {
+      "id": "c14",
+      "title": {
+        "zh": "沉睡的火山",
+        "en": "The Sleeping Volcano",
+        "ja": "眠っている火山"
+      },
+      "place": {
+        "zh": "斯塔皮",
+        "en": "Stapi",
+        "ja": "スタピ"
+      },
+      "file": "chapters/c14.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_14",
+      "bg": "village"
+    },
+    {
+      "id": "c15",
+      "title": {
+        "zh": "午夜的太阳",
+        "en": "The Midnight Sun",
+        "ja": "真夜中の太陽"
+      },
+      "place": {
+        "zh": "斯奈菲尔火山",
+        "en": "Mount Sneffels",
+        "ja": "スネッフェルス火山"
+      },
+      "file": "chapters/c15.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_15",
+      "bg": "lavafield"
+    },
+    {
+      "id": "c16",
+      "title": {
+        "zh": "山影的指尖",
+        "en": "Where the Shadow Points",
+        "ja": "影の指す先"
+      },
+      "place": {
+        "zh": "斯奈菲尔火山口",
+        "en": "The crater of Sneffels",
+        "ja": "スネッフェルス火山の噴火口"
+      },
+      "file": "chapters/c16.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_16",
+      "bg": "summit"
+    },
+    {
+      "id": "c17",
+      "title": {
+        "zh": "井口缩成一颗星",
+        "en": "A Star at the Rim",
+        "ja": "穴の上に星ひとつ"
+      },
+      "place": {
+        "zh": "中央火山通道",
+        "en": "The central shaft",
+        "ja": "中央の火道"
+      },
+      "file": "chapters/c17.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_17",
+      "bg": "shaft"
+    },
+    {
+      "id": "c18",
+      "title": {
+        "zh": "最后一眼蓝天",
+        "en": "One Last Look at the Sky",
+        "ja": "最後に見た青空"
+      },
+      "place": {
+        "zh": "熔岩斜廊",
+        "en": "The lava passage",
+        "ja": "溶岩の斜面"
+      },
+      "file": "chapters/c18.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_18",
+      "bg": "shaft"
+    },
+    {
+      "id": "c19",
+      "title": {
+        "zh": "我怎么在上坡",
+        "en": "Why Am I Climbing?",
+        "ja": "どうして上り坂なんだろう"
+      },
+      "place": {
+        "zh": "向东的岔道",
+        "en": "The eastern passage",
+        "ja": "東の分かれ道"
+      },
+      "file": "chapters/c19.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_19",
+      "bg": "fork"
+    },
+    {
+      "id": "c20",
+      "title": {
+        "zh": "掌心里的一片黑",
+        "en": "A Handful of Darkness",
+        "ja": "手のひらが真っ黒に"
+      },
+      "place": {
+        "zh": "地下煤层",
+        "en": "The coal seams",
+        "ja": "地底の石炭層"
+      },
+      "file": "chapters/c20.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_20",
+      "bg": "fork"
+    },
+    {
+      "id": "c21",
+      "title": {
+        "zh": "他替我留的一口水",
+        "en": "The Sip He Saved for Me",
+        "ja": "僕のためのひと口"
+      },
+      "place": {
+        "zh": "两条通道的交会处",
+        "en": "The fork in the tunnels",
+        "ja": "二本の坑道の分かれ目"
+      },
+      "file": "chapters/c21.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_21",
+      "bg": "fork"
+    },
+    {
+      "id": "c22",
+      "title": {
+        "zh": "灯火往深处去了",
+        "en": "A Light Going Down",
+        "ja": "遠ざかる明かり"
+      },
+      "place": {
+        "zh": "花岗岩深处",
+        "en": "Inside the granite",
+        "ja": "花崗岩の奥"
+      },
+      "file": "chapters/c22.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_22",
+      "bg": "crystal"
+    },
+    {
+      "id": "c23",
+      "title": {
+        "zh": "岩壁里有条河",
+        "en": "A River Behind the Wall",
+        "ja": "岩の向こうに川がある"
+      },
+      "place": {
+        "zh": "汉斯溪源头",
+        "en": "The spring of the Hansbach",
+        "ja": "ハンス川の源"
+      },
+      "file": "chapters/c23.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_23",
+      "bg": "crystal"
+    },
+    {
+      "id": "c24",
+      "title": {
+        "zh": "头顶是大西洋",
+        "en": "The Atlantic Overhead",
+        "ja": "頭の上に大西洋"
+      },
+      "place": {
+        "zh": "波特兰角外的海底",
+        "en": "Beneath the ocean off Cape Portland",
+        "ja": "ポートランド岬沖の海底"
+      },
+      "file": "chapters/c24.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_24",
+      "bg": "stream"
+    },
+    {
+      "id": "c25",
+      "title": {
+        "zh": "到地心要两千天",
+        "en": "Two Thousand Days to the Centre",
+        "ja": "地球の中心まで二千日"
+      },
+      "place": {
+        "zh": "大西洋下的岩洞",
+        "en": "A cavern beneath the Atlantic",
+        "ja": "大西洋の下の岩窟"
+      },
+      "file": "chapters/c25.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_25",
+      "bg": "crystal"
+    },
+    {
+      "id": "c26",
+      "title": {
+        "zh": "脚边少了一种声音",
+        "en": "The Missing Sound",
+        "ja": "足元から消えた音"
+      },
+      "place": {
+        "zh": "地下三十法里的石廊",
+        "en": "Thirty leagues underground",
+        "ja": "地下三十リューの岩道"
+      },
+      "file": "chapters/c26.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_26",
+      "bg": "shaft"
+    },
+    {
+      "id": "c27",
+      "title": {
+        "zh": "最后一点灯光",
+        "en": "The Last Flicker",
+        "ja": "最後のひとすじの光"
+      },
+      "place": {
+        "zh": "失去溪流的岔道",
+        "en": "The passage without a stream",
+        "ja": "川のない分かれ道"
+      },
+      "file": "chapters/c27.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_27",
+      "bg": "fork"
+    },
+    {
+      "id": "c28",
+      "title": {
+        "zh": "四十秒的等待",
+        "en": "Forty Seconds of Silence",
+        "ja": "返事が届くまで四十秒"
+      },
+      "place": {
+        "zh": "传声的石廊",
+        "en": "The whispering gallery",
+        "ja": "声を運ぶ岩の回廊"
+      },
+      "file": "chapters/c28.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_28",
+      "bg": "fork"
+    },
+    {
+      "id": "c29",
+      "title": {
+        "zh": "明天要上船",
+        "en": "We Sail Tomorrow",
+        "ja": "明日は船に乗る"
+      },
+      "place": {
+        "zh": "细沙铺地的小洞",
+        "en": "The sandy grotto",
+        "ja": "砂の敷かれた小洞窟"
+      },
+      "file": "chapters/c29.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_29",
+      "bg": "beach"
+    },
+    {
+      "id": "c30",
+      "title": {
+        "zh": "没有太阳的海",
+        "en": "A Sea Without a Sun",
+        "ja": "太陽のない海"
+      },
+      "place": {
+        "zh": "利登布洛克海岸边",
+        "en": "The shore of the Lidenbrock Sea",
+        "ja": "リーデンブロック海の岸辺"
+      },
+      "file": "chapters/c30.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_30",
+      "bg": "beach"
+    },
+    {
+      "id": "c31",
+      "title": {
+        "zh": "石头也能浮起来",
+        "en": "Wood as Hard as Stone",
+        "ja": "石のような木が浮いた"
+      },
+      "place": {
+        "zh": "利登布洛克海北岸",
+        "en": "North shore of the Lidenbrock Sea",
+        "ja": "リーデンブロック海の北岸"
+      },
+      "file": "chapters/c31.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_31",
+      "bg": "beach"
+    },
+    {
+      "id": "c32",
+      "title": {
+        "zh": "让她的名字留在海边",
+        "en": "A Name for Our Harbour",
+        "ja": "港にあの人の名を"
+      },
+      "place": {
+        "zh": "格劳本港",
+        "en": "Port Grauben",
+        "ja": "グラウベン港"
+      },
+      "file": "chapters/c32.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_32",
+      "bg": "ocean"
+    },
+    {
+      "id": "c33",
+      "title": {
+        "zh": "铁上的牙印",
+        "en": "Teeth Marks in Iron",
+        "ja": "鉄についた歯形"
+      },
+      "place": {
+        "zh": "利登布洛克海外海",
+        "en": "Open waters of the Lidenbrock Sea",
+        "ja": "リーデンブロック海の沖"
+      },
+      "file": "chapters/c33.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_33",
+      "bg": "ocean"
+    },
+    {
+      "id": "c34",
+      "title": {
+        "zh": "一头睡熟的鲸",
+        "en": "A Whale Fast Asleep",
+        "ja": "眠りこけたクジラ"
+      },
+      "place": {
+        "zh": "阿克塞尔岛",
+        "en": "Axel Island",
+        "ja": "アクセル島"
+      },
+      "file": "chapters/c34.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_34",
+      "bg": "ocean"
+    },
+    {
+      "id": "c35",
+      "title": {
+        "zh": "蓝白色的火球",
+        "en": "A Ball of Blue and White Fire",
+        "ja": "青と白の火の玉"
+      },
+      "place": {
+        "zh": "利登布洛克海风暴区",
+        "en": "The storm on the Lidenbrock Sea",
+        "ja": "嵐のリーデンブロック海"
+      },
+      "file": "chapters/c35.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_35",
+      "bg": "ocean"
+    },
+    {
+      "id": "c36",
+      "title": {
+        "zh": "指北的一端",
+        "en": "The North End of the Needle",
+        "ja": "北を指すはずの針"
+      },
+      "place": {
+        "zh": "遇险的海岸",
+        "en": "The wreck shore",
+        "ja": "難破した浜辺"
+      },
+      "file": "chapters/c36.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_36",
+      "bg": "storm"
+    },
+    {
+      "id": "c37",
+      "title": {
+        "zh": "脚下咔嚓一响",
+        "en": "A Crunch Underfoot",
+        "ja": "足もとでぱきり"
+      },
+      "place": {
+        "zh": "海边的白骨平原",
+        "en": "The plain of bones",
+        "ja": "海辺の骨の平原"
+      },
+      "file": "chapters/c37.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_37",
+      "bg": "beach"
+    },
+    {
+      "id": "c38",
+      "title": {
+        "zh": "一位听众的掌声",
+        "en": "An Audience of One",
+        "ja": "たった一人の拍手"
+      },
+      "place": {
+        "zh": "白骨平原",
+        "en": "The plain of bones",
+        "ja": "骨の平原"
+      },
+      "file": "chapters/c38.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_38",
+      "bg": "bones"
+    },
+    {
+      "id": "c39",
+      "title": {
+        "zh": "没有影子的森林",
+        "en": "The Forest Without Shadows",
+        "ja": "影のない森"
+      },
+      "place": {
+        "zh": "地下森林与海岬",
+        "en": "The forest and the cape",
+        "ja": "地底の森と岬"
+      },
+      "file": "chapters/c39.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_39",
+      "bg": "forest"
+    },
+    {
+      "id": "c40",
+      "title": {
+        "zh": "只走了六步",
+        "en": "Six Steps",
+        "ja": "わずか六歩"
+      },
+      "place": {
+        "zh": "萨克努塞姆角",
+        "en": "Cape Saknussemm",
+        "ja": "サクヌッセンム岬"
+      },
+      "file": "chapters/c40.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_40",
+      "bg": "beach"
+    },
+    {
+      "id": "c41",
+      "title": {
+        "zh": "海底开了一道口",
+        "en": "A Hole in the Seabed",
+        "ja": "海の底に口が開いた"
+      },
+      "place": {
+        "zh": "萨克努塞姆角的深渊",
+        "en": "The chasm at Cape Saknussemm",
+        "ja": "サクヌッセンム岬の深い裂け目"
+      },
+      "file": "chapters/c41.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_41",
+      "bg": "fork"
+    },
+    {
+      "id": "c42",
+      "title": {
+        "zh": "最后一顿早饭",
+        "en": "Our Last Breakfast",
+        "ja": "最後の朝ごはん"
+      },
+      "place": {
+        "zh": "地底竖井",
+        "en": "The underground shaft",
+        "ja": "地底の縦穴"
+      },
+      "file": "chapters/c42.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_42",
+      "bg": "shaft"
+    },
+    {
+      "id": "c43",
+      "title": {
+        "zh": "火山在喘气",
+        "en": "The Volcano Takes a Breath",
+        "ja": "火山の息つぎ"
+      },
+      "place": {
+        "zh": "活火山的通道",
+        "en": "Inside an active volcano",
+        "ja": "活火山の火道"
+      },
+      "file": "chapters/c43.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_43",
+      "bg": "shaft"
+    },
+    {
+      "id": "c44",
+      "title": {
+        "zh": "橄榄树下的答案",
+        "en": "An Answer Among the Olive Trees",
+        "ja": "オリーブの木の下の答え"
+      },
+      "place": {
+        "zh": "斯特龙博利岛",
+        "en": "Stromboli",
+        "ja": "ストロンボリ島"
+      },
+      "file": "chapters/c44.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_44",
+      "bg": "island"
+    },
+    {
+      "id": "c45",
+      "title": {
+        "zh": "罗盘的秘密",
+        "en": "The Secret of the Compass",
+        "ja": "羅針盤の秘密"
+      },
+      "place": {
+        "zh": "汉堡国王街",
+        "en": "Königstrasse, Hamburg",
+        "ja": "ハンブルクのケーニヒ通り"
+      },
+      "file": "chapters/c45.json",
+      "source": "https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_45",
+      "bg": "island"
+    }
+  ],
+  "routes": "routes.json",
+  "art": "art/index.json",
+  "sounds": {
+    "bell": "audio/sfx/bell.ogg",
+    "paper": "audio/sfx/paper.ogg",
+    "wind": "audio/sfx/wind.ogg",
+    "water": "audio/sfx/water.ogg",
+    "surf": "audio/sfx/surf.ogg",
+    "thunder": "audio/sfx/thunder.ogg",
+    "steps": "audio/sfx/steps.ogg"
+  },
+  "speakers": {
+    "axel": {
+      "zh": "阿克塞尔 · 旁白",
+      "en": "Axel · Narrator",
+      "ja": "アクセル・語り"
+    },
+    "prof": {
+      "zh": "利登布洛克教授",
+      "en": "Professor Lidenbrock",
+      "ja": "リーデンブロック教授"
+    },
+    "hans": {
+      "zh": "汉斯",
+      "en": "Hans",
+      "ja": "ハンス"
+    },
+    "grauben": {
+      "zh": "格劳本",
+      "en": "Graüben",
+      "ja": "グラウベン"
+    }
+  }
+}

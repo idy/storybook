@@ -1,0 +1,77 @@
+<defs>
+ <linearGradient id="folioAlloy" x1="0" y1="0" x2="1" y2=".88">
+  <stop stop-color="#fff2b2"/><stop offset=".22" stop-color="#c18a48"/><stop offset=".38" stop-color="#f6cb7d"/><stop offset=".55" stop-color="#ffebb1"/><stop offset=".77" stop-color="#b6753a"/><stop offset="1" stop-color="#e9bc6f"/>
+ </linearGradient>
+ <linearGradient id="folioEdge" gradientUnits="userSpaceOnUse" x1="53" y1="13" x2="1184" y2="710">
+  <stop stop-color="#ffdf93"/><stop offset=".18" stop-color="#daa159"/><stop offset=".32" stop-color="#fff1ad"/><stop offset=".61" stop-color="#d89c58"/><stop offset=".84" stop-color="#f9da89"/><stop offset="1" stop-color="#c68644"/>
+ </linearGradient>
+ <path id="folioFrame" d="M82 13H605 M675 13H1198 M1267 74V646 M1198 707H82 M13 646V74"/>
+ <path id="folioHair" d="M120 18H578 M702 18H1160 M1262 92V628 M1160 702H120 M18 628V92"/>
+ <path id="folioStar" d="M0-8C.7-2 1.6-1 6 0C1.3 1.1.7 2 0 8C-.7 2-1.8 1-6 0C-1.4-1-.7-2 0-8Z" stroke="#49291e" stroke-width="1" fill="#ffe7a2"/>
+ <g id="folioShell" stroke-linejoin="round">
+  <path d="M8.8 7.8C2.9 15.1-11.9 12.2-12 1.4C-12.1-7-5.8-12.6 1.7-12C10.2-11.3 14.9-4.2 13 3C11.7 7 6.1 8.4 3.1 5.8Z" fill="#683e27" stroke="#34201c" stroke-width="2.7"/>
+  <path d="M8.8 7.8C2.9 15.1-11.9 12.2-12 1.4C-12.1-7-5.8-12.6 1.7-12C10.2-11.3 14.9-4.2 13 3C11.6 7 6.3 8.1 3.1 5.8C6 3.8 7.5.3 5-3.2C1.3-8.5-6.3-5.8-6.1.1C-6 3.5-3.7 6.1-.1 6.4Z" fill="url(#folioAlloy)" stroke="#ffdc8f" stroke-width=".9"/>
+  <path d="M-12 1.7Q-7.9 2.9-6.2.3 M-11.4-2Q-7.9-.6-5.6-2.3 M-9.3-6.6Q-7-3.3-4.1-4.2 M-6.2-9.7Q-4.4-5.4-2-5.5 M-1.3-11.6Q-1.2-7.2.7-5.7 M3.9-11.1Q2.7-7.4 3.4-4.7 M8.9-8.6Q5.4-6.4 5.5-2.4 M12.2-4.7Q8.1-4.4 6.5-.4 M13 0Q9.2-1.4 6.3 2 M11.4 4Q8.9 1.8 5.4 4 M-10.5 6Q-8.1 6.2-5.1 3.1 M-6.9 9.6Q-4.1 9.3-3.3 5.1 M-2 11Q-.1 10 .4 6.6 M3.3 10.6L3.2 7" stroke="#774321" stroke-width=".94" fill="none"/>
+  <path d="M4.3 4.8C.1 8.3-6.5 5.5-6.1.1C-5.6-6.2 2.4-7.9 5.4-2.4C7.8 2.2 2.2 6.5-1 3.6C-4 1.1-.7-2.7 1.2-.7Q2.8.8 1.1 1.2" fill="#22413f" stroke="#f6c67c" stroke-width="1.24"/>
+  <path d="M-11.2-2.3Q-9.2-10.5-.7-11.9 M4-10.8Q9.4-9.5 11.4-5.1 M-8.4 7.8Q-5.1 11.1-1.4 11" fill="none" stroke="#fff2bd" stroke-width="1"/>
+ </g>
+ <g id="folioBranch">
+  <path d="M12.8 78V37.5Q13 24 7.5 17.5L14.5 14.5 17.5 7.5Q23.5 13 37 13H87"/>
+  <path d="M18 96V77Q18 57 24 49.5C31 41.7 43 43.5 43 55C43 65 30.5 66 30.5 58C30.5 53.5 36 52 37 55"/>
+  <path d="M18 77C19 68 23 66 26 59Q29 53 23 44Q16 33 22 23Q34 15 49 24.5C65 34 69 16 84.5 21.5C89 23.5 92.5 27.7 99 27.7Q110 27 116 18H123"/>
+  <path d="M34 18C57 14.5 69 44.5 52 48C41.5 49.5 41.7 35.5 50 36C56 36 56.5 42 52.5 42.5"/>
+  <path d="M32 61Q39 62 40 71M57 45Q69 37 78 39M57.8 45Q66 34 73.5 34C87.5 34 85.5 18 74.5 18H42"/>
+ </g>
+ <g id="folioLeaf" stroke-linejoin="round">
+  <path d="M-.6 1C-6.3-6.7-7.2-14.6 1.1-23Q6.6-10.9-.6 1Z" fill="#84502a" stroke="#372319" stroke-width="2.4"/>
+  <path d="M-.6 1C-6.3-6.7-7.2-14.6 1.1-23C1-15.7-3-12.3-.6 1Z" fill="url(#folioAlloy)"/>
+  <path d="M0 0Q5-12 1-22" fill="none" stroke="#fdd684" stroke-width="1.25"/>
+ </g>
+ <g id="folioCorner" stroke-linecap="round">
+  <use href="#folioBranch" fill="none" stroke="#281c19" stroke-width="3.9" opacity=".88"/>
+  <use href="#folioBranch" fill="none" stroke="url(#folioAlloy)" stroke-width="1.58"/>
+  <use href="#folioShell" transform="translate(32.5 32.5) rotate(-28) scale(.91)"/>
+  <use href="#folioLeaf" transform="translate(58 26) rotate(92) scale(.76)"/>
+  <use href="#folioLeaf" transform="translate(66 39) rotate(96) scale(.69)"/>
+  <use href="#folioLeaf" transform="translate(24 63) rotate(192) scale(.81)"/>
+  <use href="#folioLeaf" transform="translate(38 68) rotate(155) scale(.59)"/>
+  <path d="M82 13Q99 24 117 13 M13 68Q21 74 13 88" fill="none" stroke="#ffe39f" stroke-width="1.12"/>
+  <use href="#folioStar" transform="translate(16.1 16.1) rotate(45) scale(.78)"/>
+  <use href="#folioStar" transform="translate(97 19.5) scale(.83)"/>
+  <use href="#folioStar" transform="translate(45 46) scale(.67)"/>
+  <use href="#folioStar" transform="translate(17 81) scale(.59)"/>
+  <g fill="#ffda88" stroke="#482419" stroke-width=".8">
+   <circle cx="52" cy="42" r="1.8"/><circle cx="37" cy="55" r="1.8"/><circle cx="61" cy="49" r="1.4"/><circle cx="68" cy="46" r=".98"/>
+  </g>
+ </g>
+ <g id="folioSpindle">
+  <path d="M-70 18H-50Q-44 18-37 23Q-27 29-21 23Q-17 17-22 15Q-28 11-31 16Q-33 19-29 21 M-42 13H-34Q-26 13-20 17L-13 21"/>
+ </g>
+ <g id="folioCap" stroke-linecap="round" fill="none">
+  <use href="#folioSpindle" stroke="#251a1b" stroke-width="3.4"/>
+  <use href="#folioSpindle" stroke="#f9cf7e" stroke-width="1.32"/>
+  <use href="#folioStar" transform="translate(-47 15.5) scale(.61)"/>
+ </g>
+</defs>
+<g fill="none" pointer-events="none" aria-hidden="true">
+ <use href="#folioFrame" stroke="#291d18" opacity=".82" stroke-width="3.4"/>
+ <use href="#folioFrame" stroke="url(#folioEdge)" stroke-width="1.6"/>
+ <use href="#folioHair" stroke="#241714" stroke-width="2.5" opacity=".65"/>
+ <use href="#folioHair" stroke="url(#folioEdge)" stroke-width=".95"/>
+ <use href="#folioCorner"/>
+ <use href="#folioCorner" transform="translate(1280 0) scale(-1 1)"/>
+ <use href="#folioCorner" transform="translate(0 720) scale(1 -1)"/>
+ <use href="#folioCorner" transform="translate(1280 720) scale(-1 -1)"/>
+ <g transform="translate(640 0)">
+  <use href="#folioCap"/><use href="#folioCap" transform="scale(-1 1)"/>
+  <g transform="translate(0 20)" stroke-linejoin="round">
+   <circle r="13" fill="#203236" stroke="#36261a" stroke-width="3"/>
+   <circle r="13" stroke="#f2ba64" stroke-width="1.6"/>
+   <circle r="9.3" stroke="#ac7b48" stroke-width="1" stroke-dasharray="1 2.652"/>
+   <path d="M-8-8L0-3 8-8 3 0 8 8 0 3-8 8-3 0Z" fill="#b67d40" stroke="#ffd892" stroke-width=".8"/>
+   <path d="M0-17L3-3 17 0 3 3 0 18-3 3-17 0-3-3Z" fill="#c27e3a" stroke="#28191c" stroke-width="1.4"/>
+   <path d="M0-17V0L-3-3ZM0 0L3-3 17 0ZM0 0L3 3 0 18ZM0 0L-3 3-17 0Z" fill="#fff2b1"/>
+   <circle r="2.5" fill="#932f24" stroke="#ffe495"/>
+  </g>
+ </g>
+</g>

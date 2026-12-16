@@ -1,0 +1,9 @@
+# Windows: link the C runtime statically, so the game runs on a clean Windows without the
+# Visual C++ redistributable. raylib-sys's CMake build follows the same setting.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+# raylib-sys builds raylib with CMake, which picks the DLL runtime unless told otherwise. Only for
+# Windows: a global CMAKE_TOOLCHAIN_FILE breaks the Intel macOS cross-build.
+[env]
+CMAKE_TOOLCHAIN_FILE_x86_64_pc_windows_msvc = { value = "scripts/msvc-static-crt.cmake", relative = true }
