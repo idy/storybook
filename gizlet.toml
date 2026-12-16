@@ -1,6 +1,6 @@
 id = "io.github.idy.storybook"
 name = "Storybook"
-version = "0.1.0"
+version = "0.1.1"
 kind = "app"
 category = "app"
 platform = "native"
